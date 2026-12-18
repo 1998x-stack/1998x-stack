@@ -1,0 +1,2344 @@
+{
+  "2026-12-18": {
+    "count": 465,
+    "categories": {
+      "Other / unclassified": 173,
+      "Education & tutorials": 105,
+      "Agent systems": 31,
+      "Media & visualization": 26,
+      "RL & simulation": 22,
+      "Systems engineering": 10,
+      "Retrieval & knowledge": 31,
+      "Math & optimization": 20,
+      "Data & economics": 24,
+      "Model systems": 23
+    },
+    "projects": {
+      "100-Papers": {
+        "pushed_at": "2026-08-18T09:09:51Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "1998x-stack": {
+        "pushed_at": "2026-12-18T03:31:46Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "1998x-stack.github.io": {
+        "pushed_at": "2026-10-01T08:45:33Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "2048": {
+        "pushed_at": "2026-11-09T01:56:44Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "3D-worlds": {
+        "pushed_at": "2026-11-30T08:28:17Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "7x24": {
+        "pushed_at": "2026-11-09T06:32:37Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "A-level": {
+        "pushed_at": "2026-11-18T07:16:10Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "ace-runtime": {
+        "pushed_at": "2026-12-01T09:19:46Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "adam-vs-adamw": {
+        "pushed_at": "2026-11-07T00:16:07Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "advanced-matrix-analysis-tutorial": {
+        "pushed_at": "2026-12-01T10:19:32Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "agent-console": {
+        "pushed_at": "2026-11-16T09:05:55Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "Agent-Harness-Survey-ZH": {
+        "pushed_at": "2026-05-28T05:05:43Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "agent-jobs-in-3months": {
+        "pushed_at": "2026-11-10T10:50:52Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "agent-loop": {
+        "pushed_at": "2026-08-18T10:21:03Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "agent-skill-routing-project": {
+        "pushed_at": "2026-12-11T10:19:27Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "Agent-Tutorials": {
+        "pushed_at": "2026-12-01T09:21:11Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "Agentic-Supply-Chain-Lab": {
+        "pushed_at": "2026-12-16T10:10:05Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "ai-artwork-platform": {
+        "pushed_at": "2025-12-21T00:52:10Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "ai-book-generator": {
+        "pushed_at": "2026-10-01T01:36:14Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "AI-bottleneck": {
+        "pushed_at": "2026-11-19T09:34:21Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "ai-editor": {
+        "pushed_at": "2026-12-09T08:52:01Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "ai-fabrication-lab": {
+        "pushed_at": "2026-12-14T11:15:59Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "AI-Game-Generator": {
+        "pushed_at": "2026-11-09T13:13:06Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "ai-tricks": {
+        "pushed_at": "2026-12-01T09:18:33Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "ai-web": {
+        "pushed_at": "2026-10-01T07:31:15Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "aigc-tutorial": {
+        "pushed_at": "2026-12-01T10:17:17Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "alexnet": {
+        "pushed_at": "2026-03-28T07:22:59Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Algorithm": {
+        "pushed_at": "2024-05-24T10:24:27Z",
+        "archived": false,
+        "category": "Systems engineering"
+      },
+      "Algorithms_Introduction": {
+        "pushed_at": "2026-10-01T01:43:45Z",
+        "archived": false,
+        "category": "Systems engineering"
+      },
+      "alpha-autoresearch": {
+        "pushed_at": "2026-09-21T07:29:32Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "alpha101_factory": {
+        "pushed_at": "2026-10-09T09:48:44Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "annotated_deep_learning_paper_implementations": {
+        "pushed_at": "2024-03-18T01:52:30Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "antenna-propagation-tutorial": {
+        "pushed_at": "2026-12-01T10:21:14Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "anthropic-engineering-learn": {
+        "pushed_at": "2026-11-12T06:15:42Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "anti-procrastination-todo": {
+        "pushed_at": "2026-11-09T09:02:38Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "application-ready-data-preparation-tutorial": {
+        "pushed_at": "2026-12-01T10:23:35Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "Applying_Numerical_Linear_Algebra": {
+        "pushed_at": "2026-11-22T05:57:30Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "article_blog": {
+        "pushed_at": "2026-10-01T07:43:12Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "Artificial-intelligence-A-Modern-Approach": {
+        "pushed_at": "2026-10-01T13:17:59Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "arxiv-BaiduPCS": {
+        "pushed_at": "2026-04-22T17:25:39Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "arxiv-papers": {
+        "pushed_at": "2026-11-26T09:13:51Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "arxiv2notion": {
+        "pushed_at": "2026-11-06T14:49:00Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "arxiv_blog": {
+        "pushed_at": "2026-10-01T01:38:33Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "automotive-npu-deployment-factory": {
+        "pushed_at": "2026-10-28T10:02:10Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "autoresearch": {
+        "pushed_at": "2026-10-01T07:31:46Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "Awesome-Algorithm-interview": {
+        "pushed_at": "2026-10-01T01:43:02Z",
+        "archived": false,
+        "category": "Systems engineering"
+      },
+      "awsome-games": {
+        "pushed_at": "2026-11-18T04:30:35Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "awsome-skills": {
+        "pushed_at": "2026-11-12T14:09:36Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "baby-joy": {
+        "pushed_at": "2026-11-19T08:04:31Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "backend-development-tutorial": {
+        "pushed_at": "2026-12-01T10:27:56Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "ball-marl": {
+        "pushed_at": "2026-10-30T07:06:56Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Behavior_Finance": {
+        "pushed_at": "2026-11-21T13:02:49Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "bert-ablation-factory": {
+        "pushed_at": "2026-08-19T06:58:23Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "Bert-tutorial": {
+        "pushed_at": "2026-11-27T05:10:30Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "bilibili-creator-intelligence": {
+        "pushed_at": "2026-11-17T01:49:07Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "bilingual-technical-glossary": {
+        "pushed_at": "2026-11-27T03:42:23Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "BlogFeeds-Ecosystem": {
+        "pushed_at": "2026-12-15T02:55:34Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "BM25": {
+        "pushed_at": "2026-08-14T09:11:00Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "buffett-value-investing": {
+        "pushed_at": "2026-06-11T17:27:00Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "build-effective-agents": {
+        "pushed_at": "2026-05-20T15:37:06Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "Build_LLM": {
+        "pushed_at": "2026-10-09T09:46:35Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "CaiGenTan": {
+        "pushed_at": "2026-10-27T06:20:41Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "calculate_retire_age": {
+        "pushed_at": "2024-09-25T06:12:51Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "calculus-tutorial": {
+        "pushed_at": "2026-12-01T10:25:13Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "CAN-bus-tutorial": {
+        "pushed_at": "2026-11-27T11:15:28Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "candidate0528": {
+        "pushed_at": "2026-05-28T06:52:47Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "captcha_solver": {
+        "pushed_at": "2026-08-18T09:08:47Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "case-labs": {
+        "pushed_at": "2026-12-03T04:48:58Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "CEQT": {
+        "pushed_at": "2026-03-30T12:16:34Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "CEQTSimple": {
+        "pushed_at": "2026-10-01T07:42:34Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "ChatGPT-env-analysis": {
+        "pushed_at": "2026-11-13T04:03:55Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "chatgpt-operator": {
+        "pushed_at": "2026-12-18T02:58:21Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "ChatGPTStudy": {
+        "pushed_at": "2026-08-18T09:08:37Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "chengshi-seven-levels": {
+        "pushed_at": "2026-06-11T17:06:59Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "chenping-human-strategy": {
+        "pushed_at": "2026-06-11T16:01:54Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "chuanXiLu": {
+        "pushed_at": "2026-10-27T10:11:20Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "chunk_experiment": {
+        "pushed_at": "2026-10-28T01:31:22Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "cifar10_optim_benchmark": {
+        "pushed_at": "2026-12-01T09:21:38Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "claude-chats": {
+        "pushed_at": "2026-11-23T07:50:35Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "claude-code-agent-tutorial": {
+        "pushed_at": "2026-11-27T06:02:10Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "claude-top20-manual": {
+        "pushed_at": "2026-12-01T09:21:38Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "CNN-Visualize": {
+        "pushed_at": "2026-11-05T23:22:40Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "code-analysis-guide": {
+        "pushed_at": "2026-05-17T03:48:52Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "code_graph": {
+        "pushed_at": "2026-10-01T07:41:51Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Colab": {
+        "pushed_at": "2026-08-18T09:09:54Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "combinatorial-olympiad-tutorial": {
+        "pushed_at": "2026-11-27T06:01:03Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "combinatorial-optimization-tutorial": {
+        "pushed_at": "2026-12-01T10:27:05Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "communication": {
+        "pushed_at": "2026-11-21T16:26:03Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "communication-engineering-tutorial": {
+        "pushed_at": "2026-12-01T10:28:08Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "company-analysis": {
+        "pushed_at": "2026-10-30T10:10:49Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "compiler-principles-tutorial": {
+        "pushed_at": "2026-12-01T10:29:10Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "compression-encodings": {
+        "pushed_at": "2026-06-20T11:33:36Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Computational-Geometry": {
+        "pushed_at": "2024-06-20T08:42:14Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "computer-architecture-tutorial": {
+        "pushed_at": "2026-12-01T10:29:55Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "Computer-Vision-Tutorial": {
+        "pushed_at": "2026-11-23T01:32:46Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "Computer_Networking": {
+        "pushed_at": "2026-10-30T10:18:01Z",
+        "archived": false,
+        "category": "Systems engineering"
+      },
+      "concrete_math": {
+        "pushed_at": "2026-10-01T01:44:55Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "content-prod-lab": {
+        "pushed_at": "2026-09-02T06:11:44Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Contextual-Retrieval": {
+        "pushed_at": "2026-11-12T04:07:47Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "cosmic-sociology-tutorial": {
+        "pushed_at": "2026-12-01T10:09:35Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "coursera2cloud": {
+        "pushed_at": "2026-11-12T13:45:46Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "covid-VAR": {
+        "pushed_at": "2026-08-18T08:17:41Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "creator-audio-intelligence": {
+        "pushed_at": "2026-11-09T09:22:21Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "cron-news": {
+        "pushed_at": "2026-12-08T12:15:11Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "cryptocurrency-tutorial": {
+        "pushed_at": "2026-12-01T10:32:51Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "cryptography-tutorial": {
+        "pushed_at": "2026-12-01T10:32:49Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "CSAPP": {
+        "pushed_at": "2026-10-30T10:24:48Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "CSAPP-tutorial": {
+        "pushed_at": "2026-11-27T05:14:50Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "cuda-tutorial": {
+        "pushed_at": "2026-12-01T10:34:44Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "cuda_tutorial": {
+        "pushed_at": "2026-11-23T01:33:13Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "CuriosityLongtermism": {
+        "pushed_at": "2026-11-06T15:22:39Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Curse-of-Dim": {
+        "pushed_at": "2026-10-22T10:57:32Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "CV-tutorial": {
+        "pushed_at": "2026-11-27T05:18:31Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "dark-reader": {
+        "pushed_at": "2026-11-09T15:02:58Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "data-structures-tutorial": {
+        "pushed_at": "2026-12-01T07:42:59Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "dataset-analysis-tutorial": {
+        "pushed_at": "2026-12-01T10:37:46Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "datastructure_factory": {
+        "pushed_at": "2026-11-07T02:23:09Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "DDPG": {
+        "pushed_at": "2026-09-02T09:14:35Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "ddz-rl-lab": {
+        "pushed_at": "2026-12-17T06:54:40Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "Deep-Learning": {
+        "pushed_at": "2026-11-21T17:06:19Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "deep-learning-tuning-tutorial": {
+        "pushed_at": "2026-11-27T06:43:30Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "deep-search": {
+        "pushed_at": "2026-11-13T07:15:35Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "deepSearch": {
+        "pushed_at": "2025-08-20T08:57:22Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "deepseek-tutorial": {
+        "pushed_at": "2026-12-01T10:38:36Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "digital-signal-processing-tutorial": {
+        "pushed_at": "2026-11-27T06:49:11Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "distributed-commerce-recsys": {
+        "pushed_at": "2026-10-23T10:00:14Z",
+        "archived": false,
+        "category": "Systems engineering"
+      },
+      "distributed-systems-tutorial": {
+        "pushed_at": "2026-12-01T10:40:41Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "distributed-web-search": {
+        "pushed_at": "2026-10-26T02:09:09Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "doc_compress": {
+        "pushed_at": "2025-01-10T06:31:03Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "DQN": {
+        "pushed_at": "2026-09-02T09:14:26Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "EasyRL": {
+        "pushed_at": "2026-10-01T01:43:25Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "economics-principles-tutorial": {
+        "pushed_at": "2026-12-01T10:41:22Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "economics-video-db": {
+        "pushed_at": "2026-11-09T06:49:23Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "effective-harness": {
+        "pushed_at": "2026-11-22T06:40:12Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "electromagnetism-tutorial": {
+        "pushed_at": "2026-11-27T06:56:26Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "Elon-Musk-Communication": {
+        "pushed_at": "2026-11-12T03:51:59Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "em_kmeans_gmm": {
+        "pushed_at": "2026-08-18T09:56:16Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Emergence-Lab": {
+        "pushed_at": "2026-12-16T03:21:41Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "engineer-interview": {
+        "pushed_at": "2026-10-30T10:25:29Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "epub2notion": {
+        "pushed_at": "2026-08-18T10:29:20Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "ethernet-tutorial": {
+        "pushed_at": "2026-12-01T10:47:02Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "finance": {
+        "pushed_at": "2024-09-30T08:09:12Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "Finance-Math": {
+        "pushed_at": "2024-05-27T03:14:16Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "finance-script-studio": {
+        "pushed_at": "2026-11-10T13:59:46Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "finance_tutorial": {
+        "pushed_at": "2026-12-01T08:34:55Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "financial-analysis-tutorial": {
+        "pushed_at": "2026-12-01T10:42:57Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "financial-report-viz": {
+        "pushed_at": "2026-11-27T07:38:39Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Financial-Research-Knowledge-Base": {
+        "pushed_at": "2026-09-21T07:55:31Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "financial-statement-analysis-tutorial": {
+        "pushed_at": "2026-12-01T10:44:10Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "Financial-Visualization": {
+        "pushed_at": "2026-11-27T02:34:32Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "five-step-optimizer": {
+        "pushed_at": "2026-11-12T08:51:32Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "flying_bird": {
+        "pushed_at": "2026-11-09T01:52:25Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "four-great-novels-viz": {
+        "pushed_at": "2026-11-27T03:14:26Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "fpga-verilog-tutorial": {
+        "pushed_at": "2026-11-27T07:11:02Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "fund-analysis": {
+        "pushed_at": "2026-12-01T09:21:20Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "GameForge": {
+        "pushed_at": "2026-12-18T03:15:40Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "games": {
+        "pushed_at": "2026-11-10T02:09:15Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "GAN": {
+        "pushed_at": "2024-04-24T08:56:04Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "GaoKaoWeb": {
+        "pushed_at": "2026-11-02T10:11:23Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Generative-UI": {
+        "pushed_at": "2026-12-04T03:41:18Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "globalThinkTankReportInterpretation5": {
+        "pushed_at": "2026-08-18T09:10:01Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "GNN": {
+        "pushed_at": "2024-05-24T09:07:52Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Go": {
+        "pushed_at": "2026-11-09T00:35:21Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "go_gym": {
+        "pushed_at": "2026-11-09T15:36:52Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "gomoku-exact5-env": {
+        "pushed_at": "2026-11-09T02:18:13Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "gomoku_zero": {
+        "pushed_at": "2026-11-09T02:38:17Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "gov-relation": {
+        "pushed_at": "2026-09-22T03:52:19Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "gpt1_ablation_factory": {
+        "pushed_at": "2026-11-06T14:55:15Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "gpt2_from_scratch": {
+        "pushed_at": "2026-09-02T09:14:55Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "gradio_memory_chat": {
+        "pushed_at": "2025-12-22T04:19:22Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "graphrag_project": {
+        "pushed_at": "2026-10-01T01:37:11Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "graphRagX": {
+        "pushed_at": "2026-10-28T10:37:22Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "growth-loop": {
+        "pushed_at": "2026-11-09T08:03:38Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "gym-envs": {
+        "pushed_at": "2026-11-09T12:49:41Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "hacknews": {
+        "pushed_at": "2026-11-26T09:13:47Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "happyLandlord": {
+        "pushed_at": "2026-10-01T01:37:39Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "healthcare_startup": {
+        "pushed_at": "2026-08-18T09:06:02Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "heros-distill": {
+        "pushed_at": "2026-10-01T01:16:59Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "hf_paper_system": {
+        "pushed_at": "2026-10-01T01:36:28Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "High-School-Research-Programs": {
+        "pushed_at": "2026-11-10T10:46:05Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "home-blog": {
+        "pushed_at": "2026-10-23T07:00:56Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "HTTP-protocol-tutorial": {
+        "pushed_at": "2026-12-01T10:11:23Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "in2weeks-monorepo": {
+        "pushed_at": "2026-11-07T06:31:59Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "india-supply-chain-watch": {
+        "pushed_at": "2026-11-19T04:15:07Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "industrial-rag-factory": {
+        "pushed_at": "2026-10-29T14:20:52Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "information-theory-tutorial": {
+        "pushed_at": "2026-12-01T08:59:37Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "insurance-tutorial": {
+        "pushed_at": "2026-12-01T10:47:49Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "integrated-circuit-design-tutorial": {
+        "pushed_at": "2026-12-01T10:48:40Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "intelligent-browser-tool": {
+        "pushed_at": "2026-11-06T14:51:00Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "interview-posts": {
+        "pushed_at": "2026-12-02T08:28:26Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "interview_hashcards": {
+        "pushed_at": "2026-10-01T01:39:31Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "investment-tutorial": {
+        "pushed_at": "2026-12-01T10:51:13Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "investment_portfolio": {
+        "pushed_at": "2026-10-01T01:43:37Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "ipoipo_downloader": {
+        "pushed_at": "2026-10-29T07:07:33Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "James-7Questions": {
+        "pushed_at": "2026-11-18T07:14:20Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "jiangxi_research": {
+        "pushed_at": "2026-10-27T09:10:14Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "jina_tokenizer": {
+        "pushed_at": "2026-11-04T08:18:57Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "job-route": {
+        "pushed_at": "2026-11-12T06:20:48Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "JsonParseWeb": {
+        "pushed_at": "2026-11-04T01:41:28Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "jump_jump": {
+        "pushed_at": "2026-11-09T01:50:06Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "KG": {
+        "pushed_at": "2024-04-30T00:50:58Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "Knowledge-DB": {
+        "pushed_at": "2026-11-27T10:33:23Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "law-ontology": {
+        "pushed_at": "2026-11-20T16:25:09Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "learn-anything": {
+        "pushed_at": "2026-11-12T13:46:02Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "learn-bindiff": {
+        "pushed_at": "2026-12-01T09:20:08Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "learn-course-in-48-hours": {
+        "pushed_at": "2026-11-14T14:35:24Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "learn-deep-research": {
+        "pushed_at": "2026-08-18T10:25:21Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "learn-langchain": {
+        "pushed_at": "2026-12-15T02:50:39Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "learn-llm": {
+        "pushed_at": "2026-08-18T10:19:56Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "learn-ml": {
+        "pushed_at": "2026-11-06T14:51:57Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "learn-prime-agent": {
+        "pushed_at": "2026-08-18T10:24:46Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "learn-pytorch": {
+        "pushed_at": "2026-08-18T10:20:37Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "learn-recommendation-system": {
+        "pushed_at": "2026-08-18T10:24:14Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "learn-rl": {
+        "pushed_at": "2026-08-18T10:20:44Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "learn-rlhf": {
+        "pushed_at": "2026-08-18T10:24:11Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "learn-search-engine": {
+        "pushed_at": "2026-08-18T10:24:29Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "learn-seq2seq": {
+        "pushed_at": "2026-11-06T14:50:52Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "LearningNotes": {
+        "pushed_at": "2026-11-06T19:14:58Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "leetcode-posts": {
+        "pushed_at": "2026-11-22T06:41:54Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "leetcode-tutorial": {
+        "pushed_at": "2026-12-01T10:49:47Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "leetcode2notion": {
+        "pushed_at": "2026-11-06T23:14:46Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "LeetcodeX": {
+        "pushed_at": "2026-08-18T09:09:58Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "LeetMath": {
+        "pushed_at": "2026-11-18T04:31:11Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "LEGO-Worlds": {
+        "pushed_at": "2026-11-18T06:53:04Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "lifeproj": {
+        "pushed_at": "2026-08-18T10:02:13Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "linbiao-operational-command": {
+        "pushed_at": "2026-06-13T14:45:50Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Linear-Algebra": {
+        "pushed_at": "2026-11-22T04:11:50Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "linux-0.01-analysis": {
+        "pushed_at": "2026-08-18T09:10:05Z",
+        "archived": false,
+        "category": "Systems engineering"
+      },
+      "linux-kernel-source-tutorial": {
+        "pushed_at": "2026-11-27T07:55:31Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "liubang-talent-orchestration": {
+        "pushed_at": "2026-06-11T17:16:30Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "liuqiangdong-operational-excellence": {
+        "pushed_at": "2026-06-11T17:19:05Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "llama-tutorial": {
+        "pushed_at": "2026-11-27T08:02:04Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "llm-agent-engineering-tutorial": {
+        "pushed_at": "2026-12-01T10:51:56Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "LLM-data-tutorial": {
+        "pushed_at": "2026-12-01T10:15:15Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "LLM-infra-tutorials": {
+        "pushed_at": "2026-11-23T01:35:26Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "llm-legal-assistant": {
+        "pushed_at": "2026-11-09T02:55:56Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "llm-training-deployment-tutorial": {
+        "pushed_at": "2026-12-01T10:54:12Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "llm-wiki-plugin": {
+        "pushed_at": "2026-10-01T01:30:04Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "logparser_llm": {
+        "pushed_at": "2025-12-23T03:15:14Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "lora-factory": {
+        "pushed_at": "2026-10-01T01:37:16Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "machine-learning-tutorial": {
+        "pushed_at": "2026-11-27T08:08:31Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "machine_learning": {
+        "pushed_at": "2026-08-18T10:27:29Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "macroeconomics": {
+        "pushed_at": "2026-11-05T11:24:20Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "macroeconomics-tutorial": {
+        "pushed_at": "2026-12-01T10:56:55Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "manim_math": {
+        "pushed_at": "2026-12-04T04:11:03Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "mao-database": {
+        "pushed_at": "2026-12-13T07:06:25Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "mao-quote-poster-skill": {
+        "pushed_at": "2026-11-20T13:46:18Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "maoZeDong": {
+        "pushed_at": "2026-12-13T03:50:05Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "maoZeDongYuLu": {
+        "pushed_at": "2026-09-22T03:53:01Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "MarioGame": {
+        "pushed_at": "2026-11-09T02:35:43Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "math-console": {
+        "pushed_at": "2026-11-17T08:00:44Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "math-exams": {
+        "pushed_at": "2026-12-10T10:18:32Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "math-html-lesson": {
+        "pushed_at": "2026-12-06T05:45:21Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "math-lessons": {
+        "pushed_at": "2026-12-06T06:05:42Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "math-notes": {
+        "pushed_at": "2026-12-18T02:04:43Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "math-notes-design-skill": {
+        "pushed_at": "2026-12-04T03:39:53Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "math-posts": {
+        "pushed_at": "2026-12-04T14:48:35Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "math-ppt": {
+        "pushed_at": "2026-11-14T12:08:39Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "math-questions": {
+        "pushed_at": "2026-12-06T03:58:08Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "math_game": {
+        "pushed_at": "2026-11-09T02:14:07Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "Mathematical_Finance": {
+        "pushed_at": "2026-10-01T01:43:19Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "MathEngine": {
+        "pushed_at": "2026-12-16T04:24:49Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "mathX": {
+        "pushed_at": "2026-08-18T09:10:12Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "Matrix_Computations": {
+        "pushed_at": "2026-10-01T01:45:02Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "MBTI": {
+        "pushed_at": "2026-12-01T08:03:30Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "MCTS-SNAKE": {
+        "pushed_at": "2026-02-12T02:23:34Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "Mechanical-Worlds": {
+        "pushed_at": "2026-11-18T08:40:42Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Medical-Text2SQL-Lab": {
+        "pushed_at": "2026-12-11T10:13:00Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "MedSim-Tutor": {
+        "pushed_at": "2026-12-12T14:55:26Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "mega-harness": {
+        "pushed_at": "2026-09-22T02:11:21Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "memcached-source-analysis-tutorial": {
+        "pushed_at": "2026-12-01T10:59:31Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "mentor_evaluations": {
+        "pushed_at": "2026-10-01T01:35:32Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "metagpt-framework": {
+        "pushed_at": "2026-10-01T01:36:12Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "Microeconomics": {
+        "pushed_at": "2026-10-01T01:43:15Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "microeconomics-tutorial": {
+        "pushed_at": "2026-12-01T07:50:16Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "mid-harness": {
+        "pushed_at": "2026-11-12T14:09:34Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "mindmap": {
+        "pushed_at": "2026-11-09T15:57:54Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "mini-pi-agent": {
+        "pushed_at": "2026-10-14T07:20:40Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "mini-pytorch": {
+        "pushed_at": "2026-10-13T08:15:03Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "mini-redis": {
+        "pushed_at": "2026-11-07T04:29:16Z",
+        "archived": false,
+        "category": "Systems engineering"
+      },
+      "mini-sandbox": {
+        "pushed_at": "2026-08-18T10:21:52Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "mini-sqlite": {
+        "pushed_at": "2026-10-14T07:56:50Z",
+        "archived": false,
+        "category": "Systems engineering"
+      },
+      "mini-vllm": {
+        "pushed_at": "2026-10-14T07:36:26Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "mlfactory": {
+        "pushed_at": "2026-10-01T01:37:30Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "mlmetrics": {
+        "pushed_at": "2026-08-18T09:09:11Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "MOE-tutorial": {
+        "pushed_at": "2026-11-27T05:24:54Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "monetary-banking-tutorial": {
+        "pushed_at": "2026-11-27T10:45:11Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "MuJoCo-Environment-Console": {
+        "pushed_at": "2026-11-19T06:21:01Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "mujoco-rl": {
+        "pushed_at": "2026-10-29T14:20:49Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "multi-agent-systems-tutorial": {
+        "pushed_at": "2026-12-01T11:03:46Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "multivariate-statistics-tutorial": {
+        "pushed_at": "2026-12-01T09:25:24Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "musk-decision-interrogation": {
+        "pushed_at": "2026-05-27T14:07:54Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "myblog": {
+        "pushed_at": "2026-10-01T01:38:42Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "MyCodeCategory": {
+        "pushed_at": "2026-08-18T10:22:09Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "myMoney": {
+        "pushed_at": "2026-08-18T09:10:27Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "nano-ar5iv": {
+        "pushed_at": "2026-11-06T14:36:21Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "nano-Bert": {
+        "pushed_at": "2026-10-22T17:40:44Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "nano-deepinfer": {
+        "pushed_at": "2026-10-28T01:49:30Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "nano-nlp": {
+        "pushed_at": "2026-10-22T08:10:35Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "nano-prml": {
+        "pushed_at": "2026-10-28T01:38:36Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "nano-quant": {
+        "pushed_at": "2026-10-28T01:40:32Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "nano-rl": {
+        "pushed_at": "2026-10-22T08:08:23Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "Nebula-Notebook": {
+        "pushed_at": "2026-11-20T14:35:49Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "network-science-tutorial": {
+        "pushed_at": "2026-12-01T09:29:10Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "news-video-pipeline": {
+        "pushed_at": "2026-11-18T04:28:55Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "news_aggregator": {
+        "pushed_at": "2026-11-06T16:21:09Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "Notebook-Builder": {
+        "pushed_at": "2026-11-13T06:38:22Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "numerical-analysis-tutorial": {
+        "pushed_at": "2026-11-27T08:49:55Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "Numerical_Optimization": {
+        "pushed_at": "2024-07-02T10:22:00Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "Numerical_Optimization_Tutorial": {
+        "pushed_at": "2026-11-27T11:55:15Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "numerical_recipes": {
+        "pushed_at": "2026-08-18T10:25:58Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "official-crawler": {
+        "pushed_at": "2026-11-16T10:38:46Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Olah-style-posts": {
+        "pushed_at": "2026-11-22T06:27:37Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "olympiad-number-theory-tutorial": {
+        "pushed_at": "2026-11-27T05:53:32Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "Ontology": {
+        "pushed_at": "2026-10-26T08:47:58Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "open_interpreter": {
+        "pushed_at": "2026-10-01T01:36:20Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "openclaw-feishu-docs": {
+        "pushed_at": "2026-08-18T10:23:26Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "opencode-skill-store": {
+        "pushed_at": "2026-11-24T06:16:08Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "opencv-tutorial": {
+        "pushed_at": "2026-12-01T10:07:32Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "opencv_algorithms": {
+        "pushed_at": "2026-08-18T09:08:40Z",
+        "archived": false,
+        "category": "Systems engineering"
+      },
+      "openwebui": {
+        "pushed_at": "2026-08-18T10:20:34Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "operating-system-tutorial": {
+        "pushed_at": "2026-12-01T09:32:27Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "operations-research-scheduling-tutorial": {
+        "pushed_at": "2026-12-01T09:35:24Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "paint-maze-lab": {
+        "pushed_at": "2026-10-30T02:20:26Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "paper-summarize": {
+        "pushed_at": "2024-03-11T11:23:55Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "paper2xmind": {
+        "pushed_at": "2026-11-03T10:29:16Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "path-planning-algorithms-tutorial": {
+        "pushed_at": "2026-12-01T09:33:40Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "pi-agent-langgraph": {
+        "pushed_at": "2026-10-01T01:35:23Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "pi-memory": {
+        "pushed_at": "2026-11-12T04:10:08Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "pi-vllm-transport": {
+        "pushed_at": "2026-11-18T08:27:38Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "pi5-voice-assistant": {
+        "pushed_at": "2025-12-24T08:08:41Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Piano-Typing": {
+        "pushed_at": "2026-11-18T04:20:24Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "pillow-ffmpeg-math-video": {
+        "pushed_at": "2026-11-20T06:25:38Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "pingpong": {
+        "pushed_at": "2026-11-09T01:54:59Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "portfolio_project": {
+        "pushed_at": "2026-08-18T09:10:30Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Positioning-Strategy-Framework": {
+        "pushed_at": "2026-11-12T14:33:27Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "post-training-dataset-tutorial": {
+        "pushed_at": "2026-12-01T09:34:35Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "PPO": {
+        "pushed_at": "2024-04-28T02:30:36Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "Pre-LN-vs-Post-LN": {
+        "pushed_at": "2026-10-22T10:01:10Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "pretraining-dataset-tutorial": {
+        "pushed_at": "2026-11-27T09:22:01Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "PRML_Tutorial": {
+        "pushed_at": "2026-11-23T01:32:57Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "projects": {
+        "pushed_at": "2026-11-09T05:27:44Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "PyScene-Engine": {
+        "pushed_at": "2026-12-01T06:36:13Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "pytorch-post": {
+        "pushed_at": "2026-11-25T10:40:25Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "pytorch-tutorial": {
+        "pushed_at": "2026-12-01T09:36:40Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "qasper_retrieval": {
+        "pushed_at": "2026-10-09T08:31:19Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "qiushi-ontology": {
+        "pushed_at": "2026-08-18T10:34:29Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "qwen-swe-agent": {
+        "pushed_at": "2026-08-18T10:21:22Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "qwen3_0_6B_apps": {
+        "pushed_at": "2026-08-18T09:08:57Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "qwen3_0_6B_raspberry": {
+        "pushed_at": "2026-08-07T10:20:32Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "rag-tricks": {
+        "pushed_at": "2026-10-09T08:50:46Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "rag-tutorial": {
+        "pushed_at": "2026-12-01T08:06:53Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "rag_anything": {
+        "pushed_at": "2025-12-25T07:05:11Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "rag_chunk": {
+        "pushed_at": "2025-08-20T07:33:10Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "rag_query_rewriter": {
+        "pushed_at": "2025-08-20T06:36:45Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "ragRetrievalSystem": {
+        "pushed_at": "2026-08-18T09:11:34Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "ragSystem": {
+        "pushed_at": "2025-10-29T07:24:25Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "ralph-loop": {
+        "pushed_at": "2026-11-12T13:34:55Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "random-signal-analysis-tutorial": {
+        "pushed_at": "2026-11-27T09:28:57Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "raptor": {
+        "pushed_at": "2026-08-18T10:21:49Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "recommendation-system-tutorial": {
+        "pushed_at": "2026-12-01T10:00:08Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "Recommendation-System-Tutorial-archive": {
+        "pushed_at": "2026-11-27T12:16:13Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "recsys_factory": {
+        "pushed_at": "2025-09-17T15:49:56Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "redis-source-analysis-tutorial": {
+        "pushed_at": "2026-11-27T09:49:33Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "reinforcement-learning-learning": {
+        "pushed_at": "2026-09-21T08:39:39Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "reinforcement-learning-tutorial": {
+        "pushed_at": "2026-12-01T09:41:19Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "Research-Poster": {
+        "pushed_at": "2026-11-10T10:47:54Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "resnet_ablation": {
+        "pushed_at": "2026-10-28T01:38:53Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "retirement-age-calculator": {
+        "pushed_at": "2024-09-25T06:04:29Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "rl-codes": {
+        "pushed_at": "2026-05-10T10:29:54Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "rl_reward_auto_research": {
+        "pushed_at": "2026-05-16T05:37:36Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "rl_server": {
+        "pushed_at": "2026-12-01T09:29:43Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "RL_sutton": {
+        "pushed_at": "2026-11-06T20:17:13Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "rlpack": {
+        "pushed_at": "2026-08-18T09:09:33Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "RLRobotic": {
+        "pushed_at": "2026-08-18T09:09:20Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "robotics-tutorial": {
+        "pushed_at": "2026-12-01T09:46:13Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "rust-tutorial": {
+        "pushed_at": "2026-12-01T09:53:41Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "sampling-tutorial": {
+        "pushed_at": "2026-11-27T10:13:28Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "search-engine": {
+        "pushed_at": "2026-11-13T06:46:26Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "SearchEngine": {
+        "pushed_at": "2026-11-27T04:22:27Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "securities-investment-analysis-tutorial": {
+        "pushed_at": "2026-12-01T09:54:44Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "selenium-local-search": {
+        "pushed_at": "2026-02-11T15:54:08Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "sensitive_guard": {
+        "pushed_at": "2026-08-18T09:11:38Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "sensor-network-tutorial": {
+        "pushed_at": "2026-12-01T09:57:44Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "seq2seq": {
+        "pushed_at": "2026-10-28T01:36:04Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "seq2seq-project": {
+        "pushed_at": "2025-09-16T09:21:19Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "SGLang-tutorial": {
+        "pushed_at": "2026-11-25T10:41:44Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "shanghai-hpf-research": {
+        "pushed_at": "2026-10-27T09:08:29Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "shanghai-intelligence": {
+        "pushed_at": "2026-11-26T10:21:25Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "shanghai_map": {
+        "pushed_at": "2026-11-19T05:10:44Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "ShanghaiCiv": {
+        "pushed_at": "2026-11-27T08:05:13Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "shenlun-tutorial": {
+        "pushed_at": "2026-11-27T10:22:34Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "sklearnMaster": {
+        "pushed_at": "2026-10-01T01:37:21Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "Snake": {
+        "pushed_at": "2026-11-09T00:33:38Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Snake_Web": {
+        "pushed_at": "2026-11-09T00:31:43Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Social-Network": {
+        "pushed_at": "2026-11-06T14:55:41Z",
+        "archived": false,
+        "category": "Systems engineering"
+      },
+      "social_town": {
+        "pushed_at": "2026-08-18T10:34:32Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "socratic-ai-tutor": {
+        "pushed_at": "2025-12-19T16:16:51Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "source-pytorch": {
+        "pushed_at": "2026-10-01T08:01:58Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "space_ship": {
+        "pushed_at": "2026-11-06T14:49:29Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "sqlite-source-analysis-tutorial": {
+        "pushed_at": "2026-11-27T10:31:30Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "squirrel_finder": {
+        "pushed_at": "2024-09-25T06:26:59Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "srt2ppt": {
+        "pushed_at": "2026-08-18T10:26:38Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "statistics-tutorial": {
+        "pushed_at": "2026-12-01T09:56:12Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "stock-app": {
+        "pushed_at": "2026-08-18T09:10:37Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "structural-mechanics-tutorial": {
+        "pushed_at": "2026-12-01T10:00:11Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "submod_query_optimization": {
+        "pushed_at": "2026-10-09T08:31:05Z",
+        "archived": false,
+        "category": "Math & optimization"
+      },
+      "supply-chain": {
+        "pushed_at": "2026-11-19T06:07:05Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "svg-professional-suite": {
+        "pushed_at": "2026-11-22T16:36:33Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "TaoTeChing": {
+        "pushed_at": "2026-10-27T03:54:14Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "tcopula_FIN305": {
+        "pushed_at": "2026-08-18T08:54:56Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "TetrominoDQN": {
+        "pushed_at": "2026-11-09T15:56:36Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "text_chunker": {
+        "pushed_at": "2026-11-03T08:14:28Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "the-economist-archive": {
+        "pushed_at": "2026-07-11T00:57:13Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "The-Empty-Spaces": {
+        "pushed_at": "2026-11-06T08:59:35Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "The_Elements_of_Statistical_Learning": {
+        "pushed_at": "2026-11-06T14:49:36Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "TheAnalects": {
+        "pushed_at": "2026-10-27T05:54:49Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "theArtOfWar": {
+        "pushed_at": "2026-11-06T14:53:21Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "thinking-atlas": {
+        "pushed_at": "2026-12-02T03:10:29Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "TicTacToe": {
+        "pushed_at": "2026-11-09T01:49:06Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Time-Series": {
+        "pushed_at": "2026-10-01T13:15:06Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "time-series-analysis-tutorial": {
+        "pushed_at": "2026-11-27T10:37:30Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "timeline-events": {
+        "pushed_at": "2026-11-22T06:01:33Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "tiny-harness": {
+        "pushed_at": "2026-11-12T14:48:25Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "tiny-projects": {
+        "pushed_at": "2026-11-12T13:45:45Z",
+        "archived": false,
+        "category": "Agent systems"
+      },
+      "tjnj-analysis": {
+        "pushed_at": "2026-12-05T09:15:38Z",
+        "archived": false,
+        "category": "Data & economics"
+      },
+      "TraceMap": {
+        "pushed_at": "2026-11-09T11:20:20Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "trajectory-analysis": {
+        "pushed_at": "2026-11-10T03:56:58Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Trans": {
+        "pushed_at": "2025-08-20T07:08:12Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "transformer_lab": {
+        "pushed_at": "2026-10-28T01:36:38Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "tts-model-history-tutorial": {
+        "pushed_at": "2026-12-01T09:58:43Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "tutorials": {
+        "pushed_at": "2026-12-01T09:22:00Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "USEFULL_TOOLS": {
+        "pushed_at": "2026-11-03T08:53:04Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "VAE": {
+        "pushed_at": "2024-04-24T09:05:30Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "vercel-projects": {
+        "pushed_at": "2026-11-20T02:10:48Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Vision-NVR": {
+        "pushed_at": "2026-10-23T10:06:29Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "visual-platform": {
+        "pushed_at": "2026-11-24T06:15:40Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "vllm-tutorial": {
+        "pushed_at": "2026-11-27T10:56:31Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "voice-input": {
+        "pushed_at": "2026-10-01T01:16:39Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "web-cad-platform-blueprint": {
+        "pushed_at": "2026-11-17T14:43:00Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Weight-Space-Programming": {
+        "pushed_at": "2026-11-06T10:32:40Z",
+        "archived": false,
+        "category": "Model systems"
+      },
+      "whisper-local-kit": {
+        "pushed_at": "2026-10-23T06:38:39Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "Word-Orchestra": {
+        "pushed_at": "2026-11-18T04:27:56Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "word2vec-factory": {
+        "pushed_at": "2026-10-28T02:07:33Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "work-notes": {
+        "pushed_at": "2026-11-23T16:29:08Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "workspaces": {
+        "pushed_at": "2026-08-18T10:23:19Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "X-LeetCode": {
+        "pushed_at": "2026-11-06T14:49:49Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "X-Wiki": {
+        "pushed_at": "2026-11-27T02:48:40Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "xiao_xiao_le_game": {
+        "pushed_at": "2026-11-22T06:40:46Z",
+        "archived": false,
+        "category": "RL & simulation"
+      },
+      "xie-ming-cv": {
+        "pushed_at": "2026-09-08T09:02:10Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "xieming": {
+        "pushed_at": "2026-10-01T01:35:28Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "xinwenlianbo-ontology": {
+        "pushed_at": "2026-11-17T09:42:57Z",
+        "archived": false,
+        "category": "Retrieval & knowledge"
+      },
+      "xm-journal": {
+        "pushed_at": "2026-11-23T16:24:49Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "xm-news": {
+        "pushed_at": "2026-12-02T13:02:42Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "xm-posts": {
+        "pushed_at": "2026-12-02T08:59:48Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "yolo-tutorial": {
+        "pushed_at": "2026-11-27T05:04:08Z",
+        "archived": false,
+        "category": "Education & tutorials"
+      },
+      "YouTube-Audio-Studio": {
+        "pushed_at": "2026-11-19T04:15:40Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "youtube-publishing-pipeline": {
+        "pushed_at": "2026-11-19T02:58:39Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "youtube_recsys_lab": {
+        "pushed_at": "2026-11-06T14:49:21Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "YuHan-articles": {
+        "pushed_at": "2026-11-17T09:14:05Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "zhangliang-grand-strategy": {
+        "pushed_at": "2026-06-11T16:32:45Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "zhangyiming-visualize": {
+        "pushed_at": "2026-09-22T03:19:09Z",
+        "archived": false,
+        "category": "Media & visualization"
+      },
+      "zhihu": {
+        "pushed_at": "2026-12-17T06:43:50Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "zhihu-articles": {
+        "pushed_at": "2026-11-11T09:45:28Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      },
+      "zhouYi": {
+        "pushed_at": "2026-10-27T06:55:10Z",
+        "archived": false,
+        "category": "Other / unclassified"
+      }
+    }
+  }
+}
