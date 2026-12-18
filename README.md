@@ -40,7 +40,13 @@ My work explores the intersection of **agent architectures, model infrastructure
 </tr>
 </table>
 
-## 03 / Research index
+## 03 / Repository intelligence
+
+<img src="assets/repository-distribution.svg" width="100%" alt="Public repository category distribution from catalog snapshot"/>
+
+[Explore the full inventory](catalog/README.md) · [Interactive Atlas](https://1998x-stack.github.io/1998x-stack/)
+
+## 04 / Research index
 
 **Agent systems & harnesses**
 
@@ -66,14 +72,14 @@ My work explores the intersection of **agent architectures, model infrastructure
 
 [Math Lessons](https://github.com/1998x-stack/math-lessons) · [Math Questions](https://github.com/1998x-stack/math-questions) · [Olah-style Posts](https://github.com/1998x-stack/Olah-style-posts) · [Thinking Atlas](https://github.com/1998x-stack/thinking-atlas) · [AI Editor](https://github.com/1998x-stack/ai-editor)
 
-## 04 / Development statistics
+## 05 / Development statistics
 
 <p align="center">
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1998x-stack&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Repository language distribution"/>
 <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=1998x-stack&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 </p>
 
-## 05 / Research methodology
+## 06 / Research methodology
 
 **Model → Implement → Evaluate → Refine**
 
