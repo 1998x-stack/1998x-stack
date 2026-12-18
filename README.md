@@ -2,6 +2,8 @@
 
 ### Building intelligent systems through research, experimentation and engineering.
 
+<img align="right" width="43%" src="https://github-readme-stats.vercel.app/api?username=1998x-stack&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+
 My work explores the intersection of **agent architectures, model infrastructure, mathematical optimization and interactive knowledge systems**.
 
 - Agent harnesses, memory and evaluation
@@ -11,31 +13,32 @@ My work explores the intersection of **agent architectures, model infrastructure
 
 [Repository Atlas](https://1998x-stack.github.io/1998x-stack/) · [Evidence review](catalog/evidence-review.md) · [All repositories](https://github.com/1998x-stack?tab=repositories)
 
-
+<br clear="all"/>
 
 ## 01 / Research landscape
-
-**Agents · Models · Knowledge · Decisions · Data · Visual intelligence**
 
 <img src="assets/research-landscape.svg" alt="Six research domains: agents, models, knowledge, decisions, data and visual intelligence" width="100%"/>
 
 ## 02 / Selected projects
 
-[![Generative-UI: Evidence-first HTML/SVG design harness with visual critique.](assets/projects/Generative-UI.svg)](https://github.com/1998x-stack/Generative-UI)
-
-[![Agentic-Supply-Chain-Lab: Supply-chain simulation, optimization and agent decision experiments.](assets/projects/Agentic-Supply-Chain-Lab.svg)](https://github.com/1998x-stack/Agentic-Supply-Chain-Lab)
-
-[![ddz-rl-lab: Partial-observation learning, cross-play and experiment operations.](assets/projects/ddz-rl-lab.svg)](https://github.com/1998x-stack/ddz-rl-lab)
-
-[![pi-memory: Local-first memory extension with evidence-grounded retrieval.](assets/projects/pi-memory.svg)](https://github.com/1998x-stack/pi-memory)
-
-[![Weight-Space-Programming: Parameter interventions and reproducibility audits.](assets/projects/Weight-Space-Programming.svg)](https://github.com/1998x-stack/Weight-Space-Programming)
-
-[![mini-vllm: Educational serving runtime and inference experiments.](assets/projects/mini-vllm.svg)](https://github.com/1998x-stack/mini-vllm)
-
-[![qwen-swe-agent: Minimal repository-level agent and evaluation scaffold.](assets/projects/qwen-swe-agent.svg)](https://github.com/1998x-stack/qwen-swe-agent)
-
-[![math-html-lesson: Offline interactive lessons and reusable visualization components.](assets/projects/math-html-lesson.svg)](https://github.com/1998x-stack/math-html-lesson)
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/1998x-stack/Generative-UI"><img width="100%" src="assets/projects/Generative-UI.svg" alt="Generative-UI: Evidence-first HTML/SVG design harness with visual critique."/></a></td>
+<td width="50%"><a href="https://github.com/1998x-stack/Agentic-Supply-Chain-Lab"><img width="100%" src="assets/projects/Agentic-Supply-Chain-Lab.svg" alt="Agentic-Supply-Chain-Lab: Supply-chain simulation, optimization and agent decision experiments."/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/1998x-stack/ddz-rl-lab"><img width="100%" src="assets/projects/ddz-rl-lab.svg" alt="ddz-rl-lab: Partial-observation learning, cross-play and experiment operations."/></a></td>
+<td width="50%"><a href="https://github.com/1998x-stack/pi-memory"><img width="100%" src="assets/projects/pi-memory.svg" alt="pi-memory: Local-first memory extension with evidence-grounded retrieval."/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/1998x-stack/Weight-Space-Programming"><img width="100%" src="assets/projects/Weight-Space-Programming.svg" alt="Weight-Space-Programming: Parameter interventions and reproducibility audits."/></a></td>
+<td width="50%"><a href="https://github.com/1998x-stack/mini-vllm"><img width="100%" src="assets/projects/mini-vllm.svg" alt="mini-vllm: Educational serving runtime and inference experiments."/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/1998x-stack/qwen-swe-agent"><img width="100%" src="assets/projects/qwen-swe-agent.svg" alt="qwen-swe-agent: Minimal repository-level agent and evaluation scaffold."/></a></td>
+<td width="50%"><a href="https://github.com/1998x-stack/math-html-lesson"><img width="100%" src="assets/projects/math-html-lesson.svg" alt="math-html-lesson: Offline interactive lessons and reusable visualization components."/></a></td>
+</tr>
+</table>
 
 ## 03 / Repository intelligence
 
@@ -71,7 +74,10 @@ My work explores the intersection of **agent architectures, model infrastructure
 
 ## 05 / Development statistics
 
-[View contribution activity](https://github.com/1998x-stack?tab=overview) · [Explore repositories](https://github.com/1998x-stack?tab=repositories)
+<p align="center">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1998x-stack&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Repository language distribution"/>
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=1998x-stack&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+</p>
 
 ## 06 / Research methodology
 
