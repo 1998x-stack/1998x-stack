@@ -39,6 +39,17 @@ jobs:
       - run: python -m json.tool site/data.json > /dev/null
       - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
+          python -m scripts.profile_visuals
+          python -m scripts.profile_activity
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/repository-distribution.svg assets/recent-research.svg assets/development-activity.svg assets/engineering-evidence.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public profile visuals"
+            git push origin HEAD:main
+          fi
+      - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
           git worktree add --detach /tmp/atlas-state origin/atlas-data
           mkdir -p /tmp/atlas-state/catalog
           cp catalog/history.json catalog/readme-cache.json /tmp/atlas-state/catalog/
