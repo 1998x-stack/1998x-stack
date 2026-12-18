@@ -1,0 +1,2331 @@
+{
+  "generated_at": "2026-12-18",
+  "source": "Initial catalog snapshot; metadata not yet collected",
+  "repositories": [
+    {
+      "name": "100-Papers",
+      "html_url": "https://github.com/1998x-stack/100-Papers",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "1998x-stack",
+      "html_url": "https://github.com/1998x-stack/1998x-stack",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "1998x-stack.github.io",
+      "html_url": "https://github.com/1998x-stack/1998x-stack.github.io",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "2048",
+      "html_url": "https://github.com/1998x-stack/2048",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "3D-worlds",
+      "html_url": "https://github.com/1998x-stack/3D-worlds",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "7x24",
+      "html_url": "https://github.com/1998x-stack/7x24",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "A-level",
+      "html_url": "https://github.com/1998x-stack/A-level",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "ace-runtime",
+      "html_url": "https://github.com/1998x-stack/ace-runtime",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "adam-vs-adamw",
+      "html_url": "https://github.com/1998x-stack/adam-vs-adamw",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "advanced-matrix-analysis-tutorial",
+      "html_url": "https://github.com/1998x-stack/advanced-matrix-analysis-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "ai-artwork-platform",
+      "html_url": "https://github.com/1998x-stack/ai-artwork-platform",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "ai-book-generator",
+      "html_url": "https://github.com/1998x-stack/ai-book-generator",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "AI-bottleneck",
+      "html_url": "https://github.com/1998x-stack/AI-bottleneck",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "ai-fabrication-lab",
+      "html_url": "https://github.com/1998x-stack/ai-fabrication-lab",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "ai-tricks",
+      "html_url": "https://github.com/1998x-stack/ai-tricks",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "ai-web",
+      "html_url": "https://github.com/1998x-stack/ai-web",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "aigc-tutorial",
+      "html_url": "https://github.com/1998x-stack/aigc-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "alexnet",
+      "html_url": "https://github.com/1998x-stack/alexnet",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "antenna-propagation-tutorial",
+      "html_url": "https://github.com/1998x-stack/antenna-propagation-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "anthropic-engineering-learn",
+      "html_url": "https://github.com/1998x-stack/anthropic-engineering-learn",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "anti-procrastination-todo",
+      "html_url": "https://github.com/1998x-stack/anti-procrastination-todo",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "application-ready-data-preparation-tutorial",
+      "html_url": "https://github.com/1998x-stack/application-ready-data-preparation-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Artificial-intelligence-A-Modern-Approach",
+      "html_url": "https://github.com/1998x-stack/Artificial-intelligence-A-Modern-Approach",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "arxiv-BaiduPCS",
+      "html_url": "https://github.com/1998x-stack/arxiv-BaiduPCS",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "arxiv-papers",
+      "html_url": "https://github.com/1998x-stack/arxiv-papers",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "arxiv2notion",
+      "html_url": "https://github.com/1998x-stack/arxiv2notion",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "automotive-npu-deployment-factory",
+      "html_url": "https://github.com/1998x-stack/automotive-npu-deployment-factory",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "baby-joy",
+      "html_url": "https://github.com/1998x-stack/baby-joy",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "ball-marl",
+      "html_url": "https://github.com/1998x-stack/ball-marl",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "bilibili-creator-intelligence",
+      "html_url": "https://github.com/1998x-stack/bilibili-creator-intelligence",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "bilingual-technical-glossary",
+      "html_url": "https://github.com/1998x-stack/bilingual-technical-glossary",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "BM25",
+      "html_url": "https://github.com/1998x-stack/BM25",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "buffett-value-investing",
+      "html_url": "https://github.com/1998x-stack/buffett-value-investing",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "CaiGenTan",
+      "html_url": "https://github.com/1998x-stack/CaiGenTan",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "calculate_retire_age",
+      "html_url": "https://github.com/1998x-stack/calculate_retire_age",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "CAN-bus-tutorial",
+      "html_url": "https://github.com/1998x-stack/CAN-bus-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "candidate0528",
+      "html_url": "https://github.com/1998x-stack/candidate0528",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "captcha_solver",
+      "html_url": "https://github.com/1998x-stack/captcha_solver",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "case-labs",
+      "html_url": "https://github.com/1998x-stack/case-labs",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "CEQT",
+      "html_url": "https://github.com/1998x-stack/CEQT",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "CEQTSimple",
+      "html_url": "https://github.com/1998x-stack/CEQTSimple",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "chengshi-seven-levels",
+      "html_url": "https://github.com/1998x-stack/chengshi-seven-levels",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "chenping-human-strategy",
+      "html_url": "https://github.com/1998x-stack/chenping-human-strategy",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "chuanXiLu",
+      "html_url": "https://github.com/1998x-stack/chuanXiLu",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "cifar10_optim_benchmark",
+      "html_url": "https://github.com/1998x-stack/cifar10_optim_benchmark",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "code_graph",
+      "html_url": "https://github.com/1998x-stack/code_graph",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Colab",
+      "html_url": "https://github.com/1998x-stack/Colab",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "communication",
+      "html_url": "https://github.com/1998x-stack/communication",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "communication-engineering-tutorial",
+      "html_url": "https://github.com/1998x-stack/communication-engineering-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "company-analysis",
+      "html_url": "https://github.com/1998x-stack/company-analysis",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "compression-encodings",
+      "html_url": "https://github.com/1998x-stack/compression-encodings",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Computer-Vision-Tutorial",
+      "html_url": "https://github.com/1998x-stack/Computer-Vision-Tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "content-prod-lab",
+      "html_url": "https://github.com/1998x-stack/content-prod-lab",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "cosmic-sociology-tutorial",
+      "html_url": "https://github.com/1998x-stack/cosmic-sociology-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "coursera2cloud",
+      "html_url": "https://github.com/1998x-stack/coursera2cloud",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "covid-VAR",
+      "html_url": "https://github.com/1998x-stack/covid-VAR",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "cryptocurrency-tutorial",
+      "html_url": "https://github.com/1998x-stack/cryptocurrency-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "cryptography-tutorial",
+      "html_url": "https://github.com/1998x-stack/cryptography-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "CSAPP",
+      "html_url": "https://github.com/1998x-stack/CSAPP",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "CSAPP-tutorial",
+      "html_url": "https://github.com/1998x-stack/CSAPP-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "CuriosityLongtermism",
+      "html_url": "https://github.com/1998x-stack/CuriosityLongtermism",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Curse-of-Dim",
+      "html_url": "https://github.com/1998x-stack/Curse-of-Dim",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "CV-tutorial",
+      "html_url": "https://github.com/1998x-stack/CV-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "dark-reader",
+      "html_url": "https://github.com/1998x-stack/dark-reader",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "data-structures-tutorial",
+      "html_url": "https://github.com/1998x-stack/data-structures-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "dataset-analysis-tutorial",
+      "html_url": "https://github.com/1998x-stack/dataset-analysis-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "datastructure_factory",
+      "html_url": "https://github.com/1998x-stack/datastructure_factory",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "DDPG",
+      "html_url": "https://github.com/1998x-stack/DDPG",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "deepseek-tutorial",
+      "html_url": "https://github.com/1998x-stack/deepseek-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "digital-signal-processing-tutorial",
+      "html_url": "https://github.com/1998x-stack/digital-signal-processing-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "doc_compress",
+      "html_url": "https://github.com/1998x-stack/doc_compress",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "EasyRL",
+      "html_url": "https://github.com/1998x-stack/EasyRL",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "electromagnetism-tutorial",
+      "html_url": "https://github.com/1998x-stack/electromagnetism-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Elon-Musk-Communication",
+      "html_url": "https://github.com/1998x-stack/Elon-Musk-Communication",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "em_kmeans_gmm",
+      "html_url": "https://github.com/1998x-stack/em_kmeans_gmm",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Emergence-Lab",
+      "html_url": "https://github.com/1998x-stack/Emergence-Lab",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "engineer-interview",
+      "html_url": "https://github.com/1998x-stack/engineer-interview",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "epub2notion",
+      "html_url": "https://github.com/1998x-stack/epub2notion",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "ethernet-tutorial",
+      "html_url": "https://github.com/1998x-stack/ethernet-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "financial-analysis-tutorial",
+      "html_url": "https://github.com/1998x-stack/financial-analysis-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "financial-report-viz",
+      "html_url": "https://github.com/1998x-stack/financial-report-viz",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "financial-statement-analysis-tutorial",
+      "html_url": "https://github.com/1998x-stack/financial-statement-analysis-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "five-step-optimizer",
+      "html_url": "https://github.com/1998x-stack/five-step-optimizer",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "flying_bird",
+      "html_url": "https://github.com/1998x-stack/flying_bird",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "four-great-novels-viz",
+      "html_url": "https://github.com/1998x-stack/four-great-novels-viz",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "fpga-verilog-tutorial",
+      "html_url": "https://github.com/1998x-stack/fpga-verilog-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "fund-analysis",
+      "html_url": "https://github.com/1998x-stack/fund-analysis",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "GAN",
+      "html_url": "https://github.com/1998x-stack/GAN",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "GaoKaoWeb",
+      "html_url": "https://github.com/1998x-stack/GaoKaoWeb",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "globalThinkTankReportInterpretation5",
+      "html_url": "https://github.com/1998x-stack/globalThinkTankReportInterpretation5",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "GNN",
+      "html_url": "https://github.com/1998x-stack/GNN",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Go",
+      "html_url": "https://github.com/1998x-stack/Go",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "gov-relation",
+      "html_url": "https://github.com/1998x-stack/gov-relation",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "gradio_memory_chat",
+      "html_url": "https://github.com/1998x-stack/gradio_memory_chat",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "growth-loop",
+      "html_url": "https://github.com/1998x-stack/growth-loop",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "happyLandlord",
+      "html_url": "https://github.com/1998x-stack/happyLandlord",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "healthcare_startup",
+      "html_url": "https://github.com/1998x-stack/healthcare_startup",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "heros-distill",
+      "html_url": "https://github.com/1998x-stack/heros-distill",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "hf_paper_system",
+      "html_url": "https://github.com/1998x-stack/hf_paper_system",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "in2weeks-monorepo",
+      "html_url": "https://github.com/1998x-stack/in2weeks-monorepo",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "information-theory-tutorial",
+      "html_url": "https://github.com/1998x-stack/information-theory-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "insurance-tutorial",
+      "html_url": "https://github.com/1998x-stack/insurance-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "intelligent-browser-tool",
+      "html_url": "https://github.com/1998x-stack/intelligent-browser-tool",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "interview_hashcards",
+      "html_url": "https://github.com/1998x-stack/interview_hashcards",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "ipoipo_downloader",
+      "html_url": "https://github.com/1998x-stack/ipoipo_downloader",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "James-7Questions",
+      "html_url": "https://github.com/1998x-stack/James-7Questions",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "jina_tokenizer",
+      "html_url": "https://github.com/1998x-stack/jina_tokenizer",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "job-route",
+      "html_url": "https://github.com/1998x-stack/job-route",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "JsonParseWeb",
+      "html_url": "https://github.com/1998x-stack/JsonParseWeb",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "jump_jump",
+      "html_url": "https://github.com/1998x-stack/jump_jump",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "KG",
+      "html_url": "https://github.com/1998x-stack/KG",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "learn-anything",
+      "html_url": "https://github.com/1998x-stack/learn-anything",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "learn-bindiff",
+      "html_url": "https://github.com/1998x-stack/learn-bindiff",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "learn-course-in-48-hours",
+      "html_url": "https://github.com/1998x-stack/learn-course-in-48-hours",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "learn-langchain",
+      "html_url": "https://github.com/1998x-stack/learn-langchain",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "learn-ml",
+      "html_url": "https://github.com/1998x-stack/learn-ml",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "learn-recommendation-system",
+      "html_url": "https://github.com/1998x-stack/learn-recommendation-system",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "learn-seq2seq",
+      "html_url": "https://github.com/1998x-stack/learn-seq2seq",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "LearningNotes",
+      "html_url": "https://github.com/1998x-stack/LearningNotes",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "leetcode-tutorial",
+      "html_url": "https://github.com/1998x-stack/leetcode-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "leetcode2notion",
+      "html_url": "https://github.com/1998x-stack/leetcode2notion",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "LeetcodeX",
+      "html_url": "https://github.com/1998x-stack/LeetcodeX",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "LEGO-Worlds",
+      "html_url": "https://github.com/1998x-stack/LEGO-Worlds",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "lifeproj",
+      "html_url": "https://github.com/1998x-stack/lifeproj",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "linbiao-operational-command",
+      "html_url": "https://github.com/1998x-stack/linbiao-operational-command",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "liubang-talent-orchestration",
+      "html_url": "https://github.com/1998x-stack/liubang-talent-orchestration",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "liuqiangdong-operational-excellence",
+      "html_url": "https://github.com/1998x-stack/liuqiangdong-operational-excellence",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "llama-tutorial",
+      "html_url": "https://github.com/1998x-stack/llama-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "machine_learning",
+      "html_url": "https://github.com/1998x-stack/machine_learning",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "machine-learning-tutorial",
+      "html_url": "https://github.com/1998x-stack/machine-learning-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "mao-database",
+      "html_url": "https://github.com/1998x-stack/mao-database",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "maoZeDong",
+      "html_url": "https://github.com/1998x-stack/maoZeDong",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "maoZeDongYuLu",
+      "html_url": "https://github.com/1998x-stack/maoZeDongYuLu",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Matrix_Computations",
+      "html_url": "https://github.com/1998x-stack/Matrix_Computations",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "MBTI",
+      "html_url": "https://github.com/1998x-stack/MBTI",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Mechanical-Worlds",
+      "html_url": "https://github.com/1998x-stack/Mechanical-Worlds",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Medical-Text2SQL-Lab",
+      "html_url": "https://github.com/1998x-stack/Medical-Text2SQL-Lab",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "MedSim-Tutor",
+      "html_url": "https://github.com/1998x-stack/MedSim-Tutor",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "memcached-source-analysis-tutorial",
+      "html_url": "https://github.com/1998x-stack/memcached-source-analysis-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "mentor_evaluations",
+      "html_url": "https://github.com/1998x-stack/mentor_evaluations",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "mindmap",
+      "html_url": "https://github.com/1998x-stack/mindmap",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "mini-sandbox",
+      "html_url": "https://github.com/1998x-stack/mini-sandbox",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "mlfactory",
+      "html_url": "https://github.com/1998x-stack/mlfactory",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "mlmetrics",
+      "html_url": "https://github.com/1998x-stack/mlmetrics",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "musk-decision-interrogation",
+      "html_url": "https://github.com/1998x-stack/musk-decision-interrogation",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "MyCodeCategory",
+      "html_url": "https://github.com/1998x-stack/MyCodeCategory",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "myMoney",
+      "html_url": "https://github.com/1998x-stack/myMoney",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "nano-ar5iv",
+      "html_url": "https://github.com/1998x-stack/nano-ar5iv",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "nano-deepinfer",
+      "html_url": "https://github.com/1998x-stack/nano-deepinfer",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "nano-nlp",
+      "html_url": "https://github.com/1998x-stack/nano-nlp",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "nano-prml",
+      "html_url": "https://github.com/1998x-stack/nano-prml",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Nebula-Notebook",
+      "html_url": "https://github.com/1998x-stack/Nebula-Notebook",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "official-crawler",
+      "html_url": "https://github.com/1998x-stack/official-crawler",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "open_interpreter",
+      "html_url": "https://github.com/1998x-stack/open_interpreter",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "openclaw-feishu-docs",
+      "html_url": "https://github.com/1998x-stack/openclaw-feishu-docs",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "opencv-tutorial",
+      "html_url": "https://github.com/1998x-stack/opencv-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "paint-maze-lab",
+      "html_url": "https://github.com/1998x-stack/paint-maze-lab",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "paper-summarize",
+      "html_url": "https://github.com/1998x-stack/paper-summarize",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "paper2xmind",
+      "html_url": "https://github.com/1998x-stack/paper2xmind",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "pi5-voice-assistant",
+      "html_url": "https://github.com/1998x-stack/pi5-voice-assistant",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Piano-Typing",
+      "html_url": "https://github.com/1998x-stack/Piano-Typing",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "pingpong",
+      "html_url": "https://github.com/1998x-stack/pingpong",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "portfolio_project",
+      "html_url": "https://github.com/1998x-stack/portfolio_project",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Positioning-Strategy-Framework",
+      "html_url": "https://github.com/1998x-stack/Positioning-Strategy-Framework",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "post-training-dataset-tutorial",
+      "html_url": "https://github.com/1998x-stack/post-training-dataset-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Pre-LN-vs-Post-LN",
+      "html_url": "https://github.com/1998x-stack/Pre-LN-vs-Post-LN",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "pretraining-dataset-tutorial",
+      "html_url": "https://github.com/1998x-stack/pretraining-dataset-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "PRML_Tutorial",
+      "html_url": "https://github.com/1998x-stack/PRML_Tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "projects",
+      "html_url": "https://github.com/1998x-stack/projects",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "PyScene-Engine",
+      "html_url": "https://github.com/1998x-stack/PyScene-Engine",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "random-signal-analysis-tutorial",
+      "html_url": "https://github.com/1998x-stack/random-signal-analysis-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "raptor",
+      "html_url": "https://github.com/1998x-stack/raptor",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "recommendation-system-tutorial",
+      "html_url": "https://github.com/1998x-stack/recommendation-system-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Recommendation-System-Tutorial-archive",
+      "html_url": "https://github.com/1998x-stack/Recommendation-System-Tutorial-archive",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "recsys_factory",
+      "html_url": "https://github.com/1998x-stack/recsys_factory",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "resnet_ablation",
+      "html_url": "https://github.com/1998x-stack/resnet_ablation",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "retirement-age-calculator",
+      "html_url": "https://github.com/1998x-stack/retirement-age-calculator",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "sampling-tutorial",
+      "html_url": "https://github.com/1998x-stack/sampling-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "sensitive_guard",
+      "html_url": "https://github.com/1998x-stack/sensitive_guard",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "seq2seq",
+      "html_url": "https://github.com/1998x-stack/seq2seq",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "seq2seq-project",
+      "html_url": "https://github.com/1998x-stack/seq2seq-project",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "SGLang-tutorial",
+      "html_url": "https://github.com/1998x-stack/SGLang-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "shenlun-tutorial",
+      "html_url": "https://github.com/1998x-stack/shenlun-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "sklearnMaster",
+      "html_url": "https://github.com/1998x-stack/sklearnMaster",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "social_town",
+      "html_url": "https://github.com/1998x-stack/social_town",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "socratic-ai-tutor",
+      "html_url": "https://github.com/1998x-stack/socratic-ai-tutor",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "space_ship",
+      "html_url": "https://github.com/1998x-stack/space_ship",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "structural-mechanics-tutorial",
+      "html_url": "https://github.com/1998x-stack/structural-mechanics-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "TaoTeChing",
+      "html_url": "https://github.com/1998x-stack/TaoTeChing",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "tcopula_FIN305",
+      "html_url": "https://github.com/1998x-stack/tcopula_FIN305",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "The_Elements_of_Statistical_Learning",
+      "html_url": "https://github.com/1998x-stack/The_Elements_of_Statistical_Learning",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "the-economist-archive",
+      "html_url": "https://github.com/1998x-stack/the-economist-archive",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "The-Empty-Spaces",
+      "html_url": "https://github.com/1998x-stack/The-Empty-Spaces",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "TheAnalects",
+      "html_url": "https://github.com/1998x-stack/TheAnalects",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "theArtOfWar",
+      "html_url": "https://github.com/1998x-stack/theArtOfWar",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "thinking-atlas",
+      "html_url": "https://github.com/1998x-stack/thinking-atlas",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "TicTacToe",
+      "html_url": "https://github.com/1998x-stack/TicTacToe",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Time-Series",
+      "html_url": "https://github.com/1998x-stack/Time-Series",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "time-series-analysis-tutorial",
+      "html_url": "https://github.com/1998x-stack/time-series-analysis-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "timeline-events",
+      "html_url": "https://github.com/1998x-stack/timeline-events",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "tiny-projects",
+      "html_url": "https://github.com/1998x-stack/tiny-projects",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "TraceMap",
+      "html_url": "https://github.com/1998x-stack/TraceMap",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "trajectory-analysis",
+      "html_url": "https://github.com/1998x-stack/trajectory-analysis",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Trans",
+      "html_url": "https://github.com/1998x-stack/Trans",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "tts-model-history-tutorial",
+      "html_url": "https://github.com/1998x-stack/tts-model-history-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "tutorials",
+      "html_url": "https://github.com/1998x-stack/tutorials",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "USEFULL_TOOLS",
+      "html_url": "https://github.com/1998x-stack/USEFULL_TOOLS",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "VAE",
+      "html_url": "https://github.com/1998x-stack/VAE",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "vercel-projects",
+      "html_url": "https://github.com/1998x-stack/vercel-projects",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Vision-NVR",
+      "html_url": "https://github.com/1998x-stack/Vision-NVR",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "voice-input",
+      "html_url": "https://github.com/1998x-stack/voice-input",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "web-cad-platform-blueprint",
+      "html_url": "https://github.com/1998x-stack/web-cad-platform-blueprint",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "whisper-local-kit",
+      "html_url": "https://github.com/1998x-stack/whisper-local-kit",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "Word-Orchestra",
+      "html_url": "https://github.com/1998x-stack/Word-Orchestra",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "word2vec-factory",
+      "html_url": "https://github.com/1998x-stack/word2vec-factory",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "work-notes",
+      "html_url": "https://github.com/1998x-stack/work-notes",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "workspaces",
+      "html_url": "https://github.com/1998x-stack/workspaces",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "X-LeetCode",
+      "html_url": "https://github.com/1998x-stack/X-LeetCode",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "xie-ming-cv",
+      "html_url": "https://github.com/1998x-stack/xie-ming-cv",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "xieming",
+      "html_url": "https://github.com/1998x-stack/xieming",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "xm-journal",
+      "html_url": "https://github.com/1998x-stack/xm-journal",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "yolo-tutorial",
+      "html_url": "https://github.com/1998x-stack/yolo-tutorial",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "YuHan-articles",
+      "html_url": "https://github.com/1998x-stack/YuHan-articles",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "zhangliang-grand-strategy",
+      "html_url": "https://github.com/1998x-stack/zhangliang-grand-strategy",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "zhihu",
+      "html_url": "https://github.com/1998x-stack/zhihu",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "zhihu-articles",
+      "html_url": "https://github.com/1998x-stack/zhihu-articles",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "zhouYi",
+      "html_url": "https://github.com/1998x-stack/zhouYi",
+      "category": "Other / unclassified"
+    },
+    {
+      "name": "agent-console",
+      "html_url": "https://github.com/1998x-stack/agent-console",
+      "category": "Agent systems"
+    },
+    {
+      "name": "Agent-Harness-Survey-ZH",
+      "html_url": "https://github.com/1998x-stack/Agent-Harness-Survey-ZH",
+      "category": "Agent systems"
+    },
+    {
+      "name": "agent-jobs-in-3months",
+      "html_url": "https://github.com/1998x-stack/agent-jobs-in-3months",
+      "category": "Agent systems"
+    },
+    {
+      "name": "agent-loop",
+      "html_url": "https://github.com/1998x-stack/agent-loop",
+      "category": "Agent systems"
+    },
+    {
+      "name": "agent-skill-routing-project",
+      "html_url": "https://github.com/1998x-stack/agent-skill-routing-project",
+      "category": "Agent systems"
+    },
+    {
+      "name": "Agent-Tutorials",
+      "html_url": "https://github.com/1998x-stack/Agent-Tutorials",
+      "category": "Agent systems"
+    },
+    {
+      "name": "Agentic-Supply-Chain-Lab",
+      "html_url": "https://github.com/1998x-stack/Agentic-Supply-Chain-Lab",
+      "category": "Agent systems"
+    },
+    {
+      "name": "awsome-skills",
+      "html_url": "https://github.com/1998x-stack/awsome-skills",
+      "category": "Agent systems"
+    },
+    {
+      "name": "build-effective-agents",
+      "html_url": "https://github.com/1998x-stack/build-effective-agents",
+      "category": "Agent systems"
+    },
+    {
+      "name": "claude-chats",
+      "html_url": "https://github.com/1998x-stack/claude-chats",
+      "category": "Agent systems"
+    },
+    {
+      "name": "claude-code-agent-tutorial",
+      "html_url": "https://github.com/1998x-stack/claude-code-agent-tutorial",
+      "category": "Agent systems"
+    },
+    {
+      "name": "claude-top20-manual",
+      "html_url": "https://github.com/1998x-stack/claude-top20-manual",
+      "category": "Agent systems"
+    },
+    {
+      "name": "effective-harness",
+      "html_url": "https://github.com/1998x-stack/effective-harness",
+      "category": "Agent systems"
+    },
+    {
+      "name": "learn-prime-agent",
+      "html_url": "https://github.com/1998x-stack/learn-prime-agent",
+      "category": "Agent systems"
+    },
+    {
+      "name": "llm-agent-engineering-tutorial",
+      "html_url": "https://github.com/1998x-stack/llm-agent-engineering-tutorial",
+      "category": "Agent systems"
+    },
+    {
+      "name": "mao-quote-poster-skill",
+      "html_url": "https://github.com/1998x-stack/mao-quote-poster-skill",
+      "category": "Agent systems"
+    },
+    {
+      "name": "math-notes-design-skill",
+      "html_url": "https://github.com/1998x-stack/math-notes-design-skill",
+      "category": "Agent systems"
+    },
+    {
+      "name": "mega-harness",
+      "html_url": "https://github.com/1998x-stack/mega-harness",
+      "category": "Agent systems"
+    },
+    {
+      "name": "mid-harness",
+      "html_url": "https://github.com/1998x-stack/mid-harness",
+      "category": "Agent systems"
+    },
+    {
+      "name": "mini-pi-agent",
+      "html_url": "https://github.com/1998x-stack/mini-pi-agent",
+      "category": "Agent systems"
+    },
+    {
+      "name": "multi-agent-systems-tutorial",
+      "html_url": "https://github.com/1998x-stack/multi-agent-systems-tutorial",
+      "category": "Agent systems"
+    },
+    {
+      "name": "opencode-skill-store",
+      "html_url": "https://github.com/1998x-stack/opencode-skill-store",
+      "category": "Agent systems"
+    },
+    {
+      "name": "pi-agent-langgraph",
+      "html_url": "https://github.com/1998x-stack/pi-agent-langgraph",
+      "category": "Agent systems"
+    },
+    {
+      "name": "pi-memory",
+      "html_url": "https://github.com/1998x-stack/pi-memory",
+      "category": "Agent systems"
+    },
+    {
+      "name": "qwen-swe-agent",
+      "html_url": "https://github.com/1998x-stack/qwen-swe-agent",
+      "category": "Agent systems"
+    },
+    {
+      "name": "ralph-loop",
+      "html_url": "https://github.com/1998x-stack/ralph-loop",
+      "category": "Agent systems"
+    },
+    {
+      "name": "tiny-harness",
+      "html_url": "https://github.com/1998x-stack/tiny-harness",
+      "category": "Agent systems"
+    },
+    {
+      "name": "ai-editor",
+      "html_url": "https://github.com/1998x-stack/ai-editor",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "article_blog",
+      "html_url": "https://github.com/1998x-stack/article_blog",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "arxiv_blog",
+      "html_url": "https://github.com/1998x-stack/arxiv_blog",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "BlogFeeds-Ecosystem",
+      "html_url": "https://github.com/1998x-stack/BlogFeeds-Ecosystem",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "CNN-Visualize",
+      "html_url": "https://github.com/1998x-stack/CNN-Visualize",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "code-analysis-guide",
+      "html_url": "https://github.com/1998x-stack/code-analysis-guide",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "creator-audio-intelligence",
+      "html_url": "https://github.com/1998x-stack/creator-audio-intelligence",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "cron-news",
+      "html_url": "https://github.com/1998x-stack/cron-news",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "Financial-Visualization",
+      "html_url": "https://github.com/1998x-stack/Financial-Visualization",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "Generative-UI",
+      "html_url": "https://github.com/1998x-stack/Generative-UI",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "hacknews",
+      "html_url": "https://github.com/1998x-stack/hacknews",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "home-blog",
+      "html_url": "https://github.com/1998x-stack/home-blog",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "integrated-circuit-design-tutorial",
+      "html_url": "https://github.com/1998x-stack/integrated-circuit-design-tutorial",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "interview-posts",
+      "html_url": "https://github.com/1998x-stack/interview-posts",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "leetcode-posts",
+      "html_url": "https://github.com/1998x-stack/leetcode-posts",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "myblog",
+      "html_url": "https://github.com/1998x-stack/myblog",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "news_aggregator",
+      "html_url": "https://github.com/1998x-stack/news_aggregator",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "news-video-pipeline",
+      "html_url": "https://github.com/1998x-stack/news-video-pipeline",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "Notebook-Builder",
+      "html_url": "https://github.com/1998x-stack/Notebook-Builder",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "Olah-style-posts",
+      "html_url": "https://github.com/1998x-stack/Olah-style-posts",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "openwebui",
+      "html_url": "https://github.com/1998x-stack/openwebui",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "squirrel_finder",
+      "html_url": "https://github.com/1998x-stack/squirrel_finder",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "srt2ppt",
+      "html_url": "https://github.com/1998x-stack/srt2ppt",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "svg-professional-suite",
+      "html_url": "https://github.com/1998x-stack/svg-professional-suite",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "visual-platform",
+      "html_url": "https://github.com/1998x-stack/visual-platform",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "xm-news",
+      "html_url": "https://github.com/1998x-stack/xm-news",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "xm-posts",
+      "html_url": "https://github.com/1998x-stack/xm-posts",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "youtube_recsys_lab",
+      "html_url": "https://github.com/1998x-stack/youtube_recsys_lab",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "YouTube-Audio-Studio",
+      "html_url": "https://github.com/1998x-stack/YouTube-Audio-Studio",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "youtube-publishing-pipeline",
+      "html_url": "https://github.com/1998x-stack/youtube-publishing-pipeline",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "zhangyiming-visualize",
+      "html_url": "https://github.com/1998x-stack/zhangyiming-visualize",
+      "category": "Media & visualization"
+    },
+    {
+      "name": "AI-Game-Generator",
+      "html_url": "https://github.com/1998x-stack/AI-Game-Generator",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "awsome-games",
+      "html_url": "https://github.com/1998x-stack/awsome-games",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "ddz-rl-lab",
+      "html_url": "https://github.com/1998x-stack/ddz-rl-lab",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "DQN",
+      "html_url": "https://github.com/1998x-stack/DQN",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "GameForge",
+      "html_url": "https://github.com/1998x-stack/GameForge",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "games",
+      "html_url": "https://github.com/1998x-stack/games",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "go_gym",
+      "html_url": "https://github.com/1998x-stack/go_gym",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "gomoku_zero",
+      "html_url": "https://github.com/1998x-stack/gomoku_zero",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "gomoku-exact5-env",
+      "html_url": "https://github.com/1998x-stack/gomoku-exact5-env",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "gym-envs",
+      "html_url": "https://github.com/1998x-stack/gym-envs",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "learn-rl",
+      "html_url": "https://github.com/1998x-stack/learn-rl",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "learn-rlhf",
+      "html_url": "https://github.com/1998x-stack/learn-rlhf",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "MarioGame",
+      "html_url": "https://github.com/1998x-stack/MarioGame",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "math_game",
+      "html_url": "https://github.com/1998x-stack/math_game",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "MCTS-SNAKE",
+      "html_url": "https://github.com/1998x-stack/MCTS-SNAKE",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "MuJoCo-Environment-Console",
+      "html_url": "https://github.com/1998x-stack/MuJoCo-Environment-Console",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "mujoco-rl",
+      "html_url": "https://github.com/1998x-stack/mujoco-rl",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "nano-rl",
+      "html_url": "https://github.com/1998x-stack/nano-rl",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "PPO",
+      "html_url": "https://github.com/1998x-stack/PPO",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "reinforcement-learning-learning",
+      "html_url": "https://github.com/1998x-stack/reinforcement-learning-learning",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "reinforcement-learning-tutorial",
+      "html_url": "https://github.com/1998x-stack/reinforcement-learning-tutorial",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "rl_server",
+      "html_url": "https://github.com/1998x-stack/rl_server",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "RL_sutton",
+      "html_url": "https://github.com/1998x-stack/RL_sutton",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "rl-codes",
+      "html_url": "https://github.com/1998x-stack/rl-codes",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "rlpack",
+      "html_url": "https://github.com/1998x-stack/rlpack",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "RLRobotic",
+      "html_url": "https://github.com/1998x-stack/RLRobotic",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "robotics-tutorial",
+      "html_url": "https://github.com/1998x-stack/robotics-tutorial",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "Snake",
+      "html_url": "https://github.com/1998x-stack/Snake",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "Snake_Web",
+      "html_url": "https://github.com/1998x-stack/Snake_Web",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "TetrominoDQN",
+      "html_url": "https://github.com/1998x-stack/TetrominoDQN",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "xiao_xiao_le_game",
+      "html_url": "https://github.com/1998x-stack/xiao_xiao_le_game",
+      "category": "RL & simulation"
+    },
+    {
+      "name": "Algorithm",
+      "html_url": "https://github.com/1998x-stack/Algorithm",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "Algorithms_Introduction",
+      "html_url": "https://github.com/1998x-stack/Algorithms_Introduction",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "Awesome-Algorithm-interview",
+      "html_url": "https://github.com/1998x-stack/Awesome-Algorithm-interview",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "backend-development-tutorial",
+      "html_url": "https://github.com/1998x-stack/backend-development-tutorial",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "compiler-principles-tutorial",
+      "html_url": "https://github.com/1998x-stack/compiler-principles-tutorial",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "Computer_Networking",
+      "html_url": "https://github.com/1998x-stack/Computer_Networking",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "computer-architecture-tutorial",
+      "html_url": "https://github.com/1998x-stack/computer-architecture-tutorial",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "distributed-commerce-recsys",
+      "html_url": "https://github.com/1998x-stack/distributed-commerce-recsys",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "distributed-systems-tutorial",
+      "html_url": "https://github.com/1998x-stack/distributed-systems-tutorial",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "HTTP-protocol-tutorial",
+      "html_url": "https://github.com/1998x-stack/HTTP-protocol-tutorial",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "linux-0.01-analysis",
+      "html_url": "https://github.com/1998x-stack/linux-0.01-analysis",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "linux-kernel-source-tutorial",
+      "html_url": "https://github.com/1998x-stack/linux-kernel-source-tutorial",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "mini-redis",
+      "html_url": "https://github.com/1998x-stack/mini-redis",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "mini-sqlite",
+      "html_url": "https://github.com/1998x-stack/mini-sqlite",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "network-science-tutorial",
+      "html_url": "https://github.com/1998x-stack/network-science-tutorial",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "opencv_algorithms",
+      "html_url": "https://github.com/1998x-stack/opencv_algorithms",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "operating-system-tutorial",
+      "html_url": "https://github.com/1998x-stack/operating-system-tutorial",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "path-planning-algorithms-tutorial",
+      "html_url": "https://github.com/1998x-stack/path-planning-algorithms-tutorial",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "redis-source-analysis-tutorial",
+      "html_url": "https://github.com/1998x-stack/redis-source-analysis-tutorial",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "rust-tutorial",
+      "html_url": "https://github.com/1998x-stack/rust-tutorial",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "sensor-network-tutorial",
+      "html_url": "https://github.com/1998x-stack/sensor-network-tutorial",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "Social-Network",
+      "html_url": "https://github.com/1998x-stack/Social-Network",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "sqlite-source-analysis-tutorial",
+      "html_url": "https://github.com/1998x-stack/sqlite-source-analysis-tutorial",
+      "category": "Systems engineering"
+    },
+    {
+      "name": "alpha-autoresearch",
+      "html_url": "https://github.com/1998x-stack/alpha-autoresearch",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "autoresearch",
+      "html_url": "https://github.com/1998x-stack/autoresearch",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "chunk_experiment",
+      "html_url": "https://github.com/1998x-stack/chunk_experiment",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "Contextual-Retrieval",
+      "html_url": "https://github.com/1998x-stack/Contextual-Retrieval",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "deep-search",
+      "html_url": "https://github.com/1998x-stack/deep-search",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "deepSearch",
+      "html_url": "https://github.com/1998x-stack/deepSearch",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "distributed-web-search",
+      "html_url": "https://github.com/1998x-stack/distributed-web-search",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "Financial-Research-Knowledge-Base",
+      "html_url": "https://github.com/1998x-stack/Financial-Research-Knowledge-Base",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "graphrag_project",
+      "html_url": "https://github.com/1998x-stack/graphrag_project",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "graphRagX",
+      "html_url": "https://github.com/1998x-stack/graphRagX",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "High-School-Research-Programs",
+      "html_url": "https://github.com/1998x-stack/High-School-Research-Programs",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "industrial-rag-factory",
+      "html_url": "https://github.com/1998x-stack/industrial-rag-factory",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "jiangxi_research",
+      "html_url": "https://github.com/1998x-stack/jiangxi_research",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "Knowledge-DB",
+      "html_url": "https://github.com/1998x-stack/Knowledge-DB",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "law-ontology",
+      "html_url": "https://github.com/1998x-stack/law-ontology",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "learn-deep-research",
+      "html_url": "https://github.com/1998x-stack/learn-deep-research",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "learn-search-engine",
+      "html_url": "https://github.com/1998x-stack/learn-search-engine",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "llm-wiki-plugin",
+      "html_url": "https://github.com/1998x-stack/llm-wiki-plugin",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "Ontology",
+      "html_url": "https://github.com/1998x-stack/Ontology",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "operations-research-scheduling-tutorial",
+      "html_url": "https://github.com/1998x-stack/operations-research-scheduling-tutorial",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "qasper_retrieval",
+      "html_url": "https://github.com/1998x-stack/qasper_retrieval",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "qiushi-ontology",
+      "html_url": "https://github.com/1998x-stack/qiushi-ontology",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "rag_anything",
+      "html_url": "https://github.com/1998x-stack/rag_anything",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "rag_chunk",
+      "html_url": "https://github.com/1998x-stack/rag_chunk",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "rag_query_rewriter",
+      "html_url": "https://github.com/1998x-stack/rag_query_rewriter",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "rag-tricks",
+      "html_url": "https://github.com/1998x-stack/rag-tricks",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "rag-tutorial",
+      "html_url": "https://github.com/1998x-stack/rag-tutorial",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "ragRetrievalSystem",
+      "html_url": "https://github.com/1998x-stack/ragRetrievalSystem",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "ragSystem",
+      "html_url": "https://github.com/1998x-stack/ragSystem",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "Research-Poster",
+      "html_url": "https://github.com/1998x-stack/Research-Poster",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "rl_reward_auto_research",
+      "html_url": "https://github.com/1998x-stack/rl_reward_auto_research",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "search-engine",
+      "html_url": "https://github.com/1998x-stack/search-engine",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "SearchEngine",
+      "html_url": "https://github.com/1998x-stack/SearchEngine",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "selenium-local-search",
+      "html_url": "https://github.com/1998x-stack/selenium-local-search",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "shanghai-hpf-research",
+      "html_url": "https://github.com/1998x-stack/shanghai-hpf-research",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "text_chunker",
+      "html_url": "https://github.com/1998x-stack/text_chunker",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "X-Wiki",
+      "html_url": "https://github.com/1998x-stack/X-Wiki",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "xinwenlianbo-ontology",
+      "html_url": "https://github.com/1998x-stack/xinwenlianbo-ontology",
+      "category": "Retrieval & knowledge"
+    },
+    {
+      "name": "alpha101_factory",
+      "html_url": "https://github.com/1998x-stack/alpha101_factory",
+      "category": "Data & economics"
+    },
+    {
+      "name": "Behavior_Finance",
+      "html_url": "https://github.com/1998x-stack/Behavior_Finance",
+      "category": "Data & economics"
+    },
+    {
+      "name": "economics-principles-tutorial",
+      "html_url": "https://github.com/1998x-stack/economics-principles-tutorial",
+      "category": "Data & economics"
+    },
+    {
+      "name": "economics-video-db",
+      "html_url": "https://github.com/1998x-stack/economics-video-db",
+      "category": "Data & economics"
+    },
+    {
+      "name": "finance",
+      "html_url": "https://github.com/1998x-stack/finance",
+      "category": "Data & economics"
+    },
+    {
+      "name": "finance_tutorial",
+      "html_url": "https://github.com/1998x-stack/finance_tutorial",
+      "category": "Data & economics"
+    },
+    {
+      "name": "finance-script-studio",
+      "html_url": "https://github.com/1998x-stack/finance-script-studio",
+      "category": "Data & economics"
+    },
+    {
+      "name": "india-supply-chain-watch",
+      "html_url": "https://github.com/1998x-stack/india-supply-chain-watch",
+      "category": "Data & economics"
+    },
+    {
+      "name": "investment_portfolio",
+      "html_url": "https://github.com/1998x-stack/investment_portfolio",
+      "category": "Data & economics"
+    },
+    {
+      "name": "investment-tutorial",
+      "html_url": "https://github.com/1998x-stack/investment-tutorial",
+      "category": "Data & economics"
+    },
+    {
+      "name": "macroeconomics",
+      "html_url": "https://github.com/1998x-stack/macroeconomics",
+      "category": "Data & economics"
+    },
+    {
+      "name": "macroeconomics-tutorial",
+      "html_url": "https://github.com/1998x-stack/macroeconomics-tutorial",
+      "category": "Data & economics"
+    },
+    {
+      "name": "Microeconomics",
+      "html_url": "https://github.com/1998x-stack/Microeconomics",
+      "category": "Data & economics"
+    },
+    {
+      "name": "microeconomics-tutorial",
+      "html_url": "https://github.com/1998x-stack/microeconomics-tutorial",
+      "category": "Data & economics"
+    },
+    {
+      "name": "monetary-banking-tutorial",
+      "html_url": "https://github.com/1998x-stack/monetary-banking-tutorial",
+      "category": "Data & economics"
+    },
+    {
+      "name": "nano-quant",
+      "html_url": "https://github.com/1998x-stack/nano-quant",
+      "category": "Data & economics"
+    },
+    {
+      "name": "securities-investment-analysis-tutorial",
+      "html_url": "https://github.com/1998x-stack/securities-investment-analysis-tutorial",
+      "category": "Data & economics"
+    },
+    {
+      "name": "shanghai_map",
+      "html_url": "https://github.com/1998x-stack/shanghai_map",
+      "category": "Data & economics"
+    },
+    {
+      "name": "shanghai-intelligence",
+      "html_url": "https://github.com/1998x-stack/shanghai-intelligence",
+      "category": "Data & economics"
+    },
+    {
+      "name": "ShanghaiCiv",
+      "html_url": "https://github.com/1998x-stack/ShanghaiCiv",
+      "category": "Data & economics"
+    },
+    {
+      "name": "stock-app",
+      "html_url": "https://github.com/1998x-stack/stock-app",
+      "category": "Data & economics"
+    },
+    {
+      "name": "supply-chain",
+      "html_url": "https://github.com/1998x-stack/supply-chain",
+      "category": "Data & economics"
+    },
+    {
+      "name": "tjnj-analysis",
+      "html_url": "https://github.com/1998x-stack/tjnj-analysis",
+      "category": "Data & economics"
+    },
+    {
+      "name": "annotated_deep_learning_paper_implementations",
+      "html_url": "https://github.com/1998x-stack/annotated_deep_learning_paper_implementations",
+      "category": "Model systems"
+    },
+    {
+      "name": "bert-ablation-factory",
+      "html_url": "https://github.com/1998x-stack/bert-ablation-factory",
+      "category": "Model systems"
+    },
+    {
+      "name": "Bert-tutorial",
+      "html_url": "https://github.com/1998x-stack/Bert-tutorial",
+      "category": "Model systems"
+    },
+    {
+      "name": "Build_LLM",
+      "html_url": "https://github.com/1998x-stack/Build_LLM",
+      "category": "Model systems"
+    },
+    {
+      "name": "ChatGPT-env-analysis",
+      "html_url": "https://github.com/1998x-stack/ChatGPT-env-analysis",
+      "category": "Model systems"
+    },
+    {
+      "name": "chatgpt-operator",
+      "html_url": "https://github.com/1998x-stack/chatgpt-operator",
+      "category": "Model systems"
+    },
+    {
+      "name": "ChatGPTStudy",
+      "html_url": "https://github.com/1998x-stack/ChatGPTStudy",
+      "category": "Model systems"
+    },
+    {
+      "name": "cuda_tutorial",
+      "html_url": "https://github.com/1998x-stack/cuda_tutorial",
+      "category": "Model systems"
+    },
+    {
+      "name": "cuda-tutorial",
+      "html_url": "https://github.com/1998x-stack/cuda-tutorial",
+      "category": "Model systems"
+    },
+    {
+      "name": "Deep-Learning",
+      "html_url": "https://github.com/1998x-stack/Deep-Learning",
+      "category": "Model systems"
+    },
+    {
+      "name": "deep-learning-tuning-tutorial",
+      "html_url": "https://github.com/1998x-stack/deep-learning-tuning-tutorial",
+      "category": "Model systems"
+    },
+    {
+      "name": "gpt1_ablation_factory",
+      "html_url": "https://github.com/1998x-stack/gpt1_ablation_factory",
+      "category": "Model systems"
+    },
+    {
+      "name": "gpt2_from_scratch",
+      "html_url": "https://github.com/1998x-stack/gpt2_from_scratch",
+      "category": "Model systems"
+    },
+    {
+      "name": "learn-llm",
+      "html_url": "https://github.com/1998x-stack/learn-llm",
+      "category": "Model systems"
+    },
+    {
+      "name": "learn-pytorch",
+      "html_url": "https://github.com/1998x-stack/learn-pytorch",
+      "category": "Model systems"
+    },
+    {
+      "name": "LLM-data-tutorial",
+      "html_url": "https://github.com/1998x-stack/LLM-data-tutorial",
+      "category": "Model systems"
+    },
+    {
+      "name": "LLM-infra-tutorials",
+      "html_url": "https://github.com/1998x-stack/LLM-infra-tutorials",
+      "category": "Model systems"
+    },
+    {
+      "name": "llm-legal-assistant",
+      "html_url": "https://github.com/1998x-stack/llm-legal-assistant",
+      "category": "Model systems"
+    },
+    {
+      "name": "llm-training-deployment-tutorial",
+      "html_url": "https://github.com/1998x-stack/llm-training-deployment-tutorial",
+      "category": "Model systems"
+    },
+    {
+      "name": "logparser_llm",
+      "html_url": "https://github.com/1998x-stack/logparser_llm",
+      "category": "Model systems"
+    },
+    {
+      "name": "lora-factory",
+      "html_url": "https://github.com/1998x-stack/lora-factory",
+      "category": "Model systems"
+    },
+    {
+      "name": "metagpt-framework",
+      "html_url": "https://github.com/1998x-stack/metagpt-framework",
+      "category": "Model systems"
+    },
+    {
+      "name": "mini-pytorch",
+      "html_url": "https://github.com/1998x-stack/mini-pytorch",
+      "category": "Model systems"
+    },
+    {
+      "name": "mini-vllm",
+      "html_url": "https://github.com/1998x-stack/mini-vllm",
+      "category": "Model systems"
+    },
+    {
+      "name": "MOE-tutorial",
+      "html_url": "https://github.com/1998x-stack/MOE-tutorial",
+      "category": "Model systems"
+    },
+    {
+      "name": "nano-Bert",
+      "html_url": "https://github.com/1998x-stack/nano-Bert",
+      "category": "Model systems"
+    },
+    {
+      "name": "pi-vllm-transport",
+      "html_url": "https://github.com/1998x-stack/pi-vllm-transport",
+      "category": "Model systems"
+    },
+    {
+      "name": "pytorch-post",
+      "html_url": "https://github.com/1998x-stack/pytorch-post",
+      "category": "Model systems"
+    },
+    {
+      "name": "pytorch-tutorial",
+      "html_url": "https://github.com/1998x-stack/pytorch-tutorial",
+      "category": "Model systems"
+    },
+    {
+      "name": "qwen3_0_6B_apps",
+      "html_url": "https://github.com/1998x-stack/qwen3_0_6B_apps",
+      "category": "Model systems"
+    },
+    {
+      "name": "qwen3_0_6B_raspberry",
+      "html_url": "https://github.com/1998x-stack/qwen3_0_6B_raspberry",
+      "category": "Model systems"
+    },
+    {
+      "name": "source-pytorch",
+      "html_url": "https://github.com/1998x-stack/source-pytorch",
+      "category": "Model systems"
+    },
+    {
+      "name": "transformer_lab",
+      "html_url": "https://github.com/1998x-stack/transformer_lab",
+      "category": "Model systems"
+    },
+    {
+      "name": "vllm-tutorial",
+      "html_url": "https://github.com/1998x-stack/vllm-tutorial",
+      "category": "Model systems"
+    },
+    {
+      "name": "Weight-Space-Programming",
+      "html_url": "https://github.com/1998x-stack/Weight-Space-Programming",
+      "category": "Model systems"
+    },
+    {
+      "name": "Applying_Numerical_Linear_Algebra",
+      "html_url": "https://github.com/1998x-stack/Applying_Numerical_Linear_Algebra",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "calculus-tutorial",
+      "html_url": "https://github.com/1998x-stack/calculus-tutorial",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "combinatorial-olympiad-tutorial",
+      "html_url": "https://github.com/1998x-stack/combinatorial-olympiad-tutorial",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "combinatorial-optimization-tutorial",
+      "html_url": "https://github.com/1998x-stack/combinatorial-optimization-tutorial",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "Computational-Geometry",
+      "html_url": "https://github.com/1998x-stack/Computational-Geometry",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "concrete_math",
+      "html_url": "https://github.com/1998x-stack/concrete_math",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "Finance-Math",
+      "html_url": "https://github.com/1998x-stack/Finance-Math",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "LeetMath",
+      "html_url": "https://github.com/1998x-stack/LeetMath",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "Linear-Algebra",
+      "html_url": "https://github.com/1998x-stack/Linear-Algebra",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "manim_math",
+      "html_url": "https://github.com/1998x-stack/manim_math",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "math-console",
+      "html_url": "https://github.com/1998x-stack/math-console",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "math-exams",
+      "html_url": "https://github.com/1998x-stack/math-exams",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "math-html-lesson",
+      "html_url": "https://github.com/1998x-stack/math-html-lesson",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "math-lessons",
+      "html_url": "https://github.com/1998x-stack/math-lessons",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "math-notes",
+      "html_url": "https://github.com/1998x-stack/math-notes",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "math-posts",
+      "html_url": "https://github.com/1998x-stack/math-posts",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "math-ppt",
+      "html_url": "https://github.com/1998x-stack/math-ppt",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "math-questions",
+      "html_url": "https://github.com/1998x-stack/math-questions",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "Mathematical_Finance",
+      "html_url": "https://github.com/1998x-stack/Mathematical_Finance",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "MathEngine",
+      "html_url": "https://github.com/1998x-stack/MathEngine",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "mathX",
+      "html_url": "https://github.com/1998x-stack/mathX",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "multivariate-statistics-tutorial",
+      "html_url": "https://github.com/1998x-stack/multivariate-statistics-tutorial",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "Numerical_Optimization",
+      "html_url": "https://github.com/1998x-stack/Numerical_Optimization",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "Numerical_Optimization_Tutorial",
+      "html_url": "https://github.com/1998x-stack/Numerical_Optimization_Tutorial",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "numerical_recipes",
+      "html_url": "https://github.com/1998x-stack/numerical_recipes",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "numerical-analysis-tutorial",
+      "html_url": "https://github.com/1998x-stack/numerical-analysis-tutorial",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "olympiad-number-theory-tutorial",
+      "html_url": "https://github.com/1998x-stack/olympiad-number-theory-tutorial",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "pillow-ffmpeg-math-video",
+      "html_url": "https://github.com/1998x-stack/pillow-ffmpeg-math-video",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "statistics-tutorial",
+      "html_url": "https://github.com/1998x-stack/statistics-tutorial",
+      "category": "Math & optimization"
+    },
+    {
+      "name": "submod_query_optimization",
+      "html_url": "https://github.com/1998x-stack/submod_query_optimization",
+      "category": "Math & optimization"
+    }
+  ]
+}
