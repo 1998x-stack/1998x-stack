@@ -23,18 +23,21 @@ My work explores the intersection of **agent architectures, model infrastructure
 
 <table>
 <tr>
-<td width="50%" valign="top"><strong><a href="https://github.com/1998x-stack/Generative-UI">Generative-UI</a></strong><br/><sub>Generative interfaces</sub><p>Evidence-first HTML/SVG design harness with visual critique.</p></td>
-<td width="50%" valign="top"><strong><a href="https://github.com/1998x-stack/Agentic-Supply-Chain-Lab">Agentic-Supply-Chain-Lab</a></strong><br/><sub>Decision intelligence</sub><p>Supply-chain simulation, optimization and agent decision experiments.</p></td></tr>
+<td width="50%"><a href="https://github.com/1998x-stack/Generative-UI"><img width="100%" src="assets/projects/Generative-UI.svg" alt="Generative-UI: Evidence-first HTML/SVG design harness with visual critique."/></a></td>
+<td width="50%"><a href="https://github.com/1998x-stack/Agentic-Supply-Chain-Lab"><img width="100%" src="assets/projects/Agentic-Supply-Chain-Lab.svg" alt="Agentic-Supply-Chain-Lab: Supply-chain simulation, optimization and agent decision experiments."/></a></td>
+</tr>
 <tr>
-<td width="50%" valign="top"><strong><a href="https://github.com/1998x-stack/ddz-rl-lab">ddz-rl-lab</a></strong><br/><sub>Multi-agent RL</sub><p>Partial-observation learning, cross-play and experiment operations.</p></td>
-<td width="50%" valign="top"><strong><a href="https://github.com/1998x-stack/pi-memory">pi-memory</a></strong><br/><sub>Agent memory</sub><p>Local-first memory extension with evidence-grounded retrieval.</p></td></tr>
+<td width="50%"><a href="https://github.com/1998x-stack/ddz-rl-lab"><img width="100%" src="assets/projects/ddz-rl-lab.svg" alt="ddz-rl-lab: Partial-observation learning, cross-play and experiment operations."/></a></td>
+<td width="50%"><a href="https://github.com/1998x-stack/pi-memory"><img width="100%" src="assets/projects/pi-memory.svg" alt="pi-memory: Local-first memory extension with evidence-grounded retrieval."/></a></td>
+</tr>
 <tr>
-<td width="50%" valign="top"><strong><a href="https://github.com/1998x-stack/Weight-Space-Programming">Weight-Space-Programming</a></strong><br/><sub>Model research / reproduction</sub><p>Parameter interventions and reproducibility audits.</p></td>
-<td width="50%" valign="top"><strong><a href="https://github.com/1998x-stack/mini-vllm">mini-vllm</a></strong><br/><sub>Inference engineering</sub><p>Educational serving runtime and inference experiments.</p></td></tr>
+<td width="50%"><a href="https://github.com/1998x-stack/Weight-Space-Programming"><img width="100%" src="assets/projects/Weight-Space-Programming.svg" alt="Weight-Space-Programming: Parameter interventions and reproducibility audits."/></a></td>
+<td width="50%"><a href="https://github.com/1998x-stack/mini-vllm"><img width="100%" src="assets/projects/mini-vllm.svg" alt="mini-vllm: Educational serving runtime and inference experiments."/></a></td>
+</tr>
 <tr>
-<td width="50%" valign="top"><strong><a href="https://github.com/1998x-stack/qwen-swe-agent">qwen-swe-agent</a></strong><br/><sub>Coding agents</sub><p>Minimal repository-level agent and evaluation scaffold.</p></td>
-<td width="50%" valign="top"><strong><a href="https://github.com/1998x-stack/math-html-lesson">math-html-lesson</a></strong><br/><sub>Visual mathematics</sub><p>Offline interactive lessons and reusable visualization components.</p></td></tr>
-
+<td width="50%"><a href="https://github.com/1998x-stack/qwen-swe-agent"><img width="100%" src="assets/projects/qwen-swe-agent.svg" alt="qwen-swe-agent: Minimal repository-level agent and evaluation scaffold."/></a></td>
+<td width="50%"><a href="https://github.com/1998x-stack/math-html-lesson"><img width="100%" src="assets/projects/math-html-lesson.svg" alt="math-html-lesson: Offline interactive lessons and reusable visualization components."/></a></td>
+</tr>
 </table>
 
 ## 03 / Research index
