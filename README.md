@@ -30,6 +30,12 @@ I explore how intelligent systems can be built, evaluated, and improved through 
 | [Math HTML Lesson](https://github.com/1998x-stack/math-html-lesson) | Offline interactive mathematical lessons and reusable visualization components |
 | [GameForge](https://github.com/1998x-stack/GameForge) | Natural-language game creation and playable HTML5 experiences |
 
+## Repository intelligence
+
+[Public repository inventory](catalog/README.md) · [Project evidence review](catalog/evidence-review.md)
+
+The inventory separates broad exploration from selected engineering work. The evidence review records implementation boundaries and open verification tasks.
+
 ## Research & engineering map
 
 <img align="right" width="39%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1998x-stack&layout=compact&langs_count=8&theme=tokyonight" />
