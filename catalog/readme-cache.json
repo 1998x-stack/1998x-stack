@@ -13,7 +13,7 @@
     "tags": []
   },
   "1998x-stack": {
-    "pushed_at": "2026-12-18T03:31:46Z",
+    "pushed_at": "2026-12-18T03:32:13Z",
     "status": "ok",
     "evidence": {
       "readme_present": true,
@@ -1069,6 +1069,1004 @@
     },
     "tags": [
       "Agent systems",
+      "Media & visualization",
+      "Model systems",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "Build_LLM": {
+    "pushed_at": "2026-10-09T09:46:35Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": true,
+      "reproduction_mentions": true,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Model systems",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "CaiGenTan": {
+    "pushed_at": "2026-10-27T06:20:41Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": true
+    },
+    "tags": [
+      "Agent systems",
+      "Systems engineering"
+    ]
+  },
+  "calculate_retire_age": {
+    "pushed_at": "2024-09-25T06:12:51Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": []
+  },
+  "calculus-tutorial": {
+    "pushed_at": "2026-12-01T10:25:13Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Math & optimization"
+    ]
+  },
+  "CAN-bus-tutorial": {
+    "pushed_at": "2026-11-27T11:15:28Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": true,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Media & visualization",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "candidate0528": {
+    "pushed_at": "2026-05-28T06:52:47Z",
+    "status": "not_found",
+    "evidence": {}
+  },
+  "captcha_solver": {
+    "pushed_at": "2026-08-18T09:08:47Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": []
+  },
+  "case-labs": {
+    "pushed_at": "2026-12-03T04:48:58Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Agent systems",
+      "Education & tutorials",
+      "Media & visualization",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "CEQT": {
+    "pushed_at": "2026-03-30T12:16:34Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Media & visualization",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "CEQTSimple": {
+    "pushed_at": "2026-10-01T07:42:34Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Model systems",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "ChatGPT-env-analysis": {
+    "pushed_at": "2026-11-13T04:03:55Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Model systems",
+      "Agent systems",
+      "Media & visualization",
+      "Systems engineering"
+    ]
+  },
+  "chatgpt-operator": {
+    "pushed_at": "2026-12-18T02:58:21Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Model systems",
+      "Agent systems",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "ChatGPTStudy": {
+    "pushed_at": "2026-08-18T09:08:37Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": true
+    },
+    "tags": [
+      "Model systems",
+      "RL & simulation"
+    ]
+  },
+  "chengshi-seven-levels": {
+    "pushed_at": "2026-06-11T17:06:59Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Agent systems",
+      "Math & optimization",
+      "RL & simulation"
+    ]
+  },
+  "chenping-human-strategy": {
+    "pushed_at": "2026-06-11T16:01:54Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Agent systems",
+      "RL & simulation",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "chuanXiLu": {
+    "pushed_at": "2026-10-27T10:11:20Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": true
+    },
+    "tags": [
+      "Agent systems",
+      "Media & visualization",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "chunk_experiment": {
+    "pushed_at": "2026-10-28T01:31:22Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": true,
+      "reproduction_mentions": true,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Media & visualization",
+      "Model systems",
+      "RL & simulation",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "cifar10_optim_benchmark": {
+    "pushed_at": "2026-12-01T09:21:38Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": true,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Media & visualization",
+      "Model systems",
+      "Systems engineering"
+    ]
+  },
+  "claude-chats": {
+    "pushed_at": "2026-11-23T07:50:35Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": true,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Agent systems",
+      "Education & tutorials",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "claude-code-agent-tutorial": {
+    "pushed_at": "2026-11-27T06:02:10Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Agent systems",
+      "Education & tutorials",
+      "Media & visualization",
+      "Systems engineering"
+    ]
+  },
+  "claude-top20-manual": {
+    "pushed_at": "2026-12-01T09:21:38Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Agent systems",
+      "Retrieval & knowledge"
+    ]
+  },
+  "CNN-Visualize": {
+    "pushed_at": "2026-11-05T23:22:40Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": true,
+      "reproduction_mentions": true,
+      "limitation_mentions": true
+    },
+    "tags": [
+      "Media & visualization",
+      "Agent systems",
+      "Data & economics",
+      "Education & tutorials",
+      "Math & optimization",
+      "Model systems",
+      "RL & simulation",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "code-analysis-guide": {
+    "pushed_at": "2026-05-17T03:48:52Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Math & optimization",
+      "Media & visualization",
+      "Model systems",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "code_graph": {
+    "pushed_at": "2026-10-01T07:41:51Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Model systems",
+      "RL & simulation",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "Colab": {
+    "pushed_at": "2026-08-18T09:09:54Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "combinatorial-olympiad-tutorial": {
+    "pushed_at": "2026-11-27T06:01:03Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials"
+    ]
+  },
+  "combinatorial-optimization-tutorial": {
+    "pushed_at": "2026-12-01T10:27:05Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Math & optimization",
+      "Systems engineering"
+    ]
+  },
+  "communication": {
+    "pushed_at": "2026-11-21T16:26:03Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Agent systems",
+      "Model systems",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "communication-engineering-tutorial": {
+    "pushed_at": "2026-12-01T10:28:08Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials"
+    ]
+  },
+  "company-analysis": {
+    "pushed_at": "2026-10-30T10:10:49Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": true,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Agent systems",
+      "Data & economics",
+      "Media & visualization",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "compiler-principles-tutorial": {
+    "pushed_at": "2026-12-01T10:29:10Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": true,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Systems engineering",
+      "Model systems"
+    ]
+  },
+  "compression-encodings": {
+    "pushed_at": "2026-06-20T11:33:36Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Systems engineering"
+    ]
+  },
+  "Computational-Geometry": {
+    "pushed_at": "2024-06-20T08:42:14Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Math & optimization",
+      "Education & tutorials"
+    ]
+  },
+  "computer-architecture-tutorial": {
+    "pushed_at": "2026-12-01T10:29:55Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Model systems"
+    ]
+  },
+  "Computer-Vision-Tutorial": {
+    "pushed_at": "2026-11-23T01:32:46Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Math & optimization",
+      "Media & visualization",
+      "Systems engineering"
+    ]
+  },
+  "Computer_Networking": {
+    "pushed_at": "2026-10-30T10:18:01Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": true,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Systems engineering",
+      "Education & tutorials",
+      "Media & visualization"
+    ]
+  },
+  "concrete_math": {
+    "pushed_at": "2026-10-01T01:44:55Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Math & optimization"
+    ]
+  },
+  "content-prod-lab": {
+    "pushed_at": "2026-09-02T06:11:44Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Agent systems",
+      "Data & economics",
+      "Media & visualization",
+      "Model systems",
+      "Retrieval & knowledge"
+    ]
+  },
+  "Contextual-Retrieval": {
+    "pushed_at": "2026-11-12T04:07:47Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": true,
+      "reproduction_mentions": true,
+      "limitation_mentions": true
+    },
+    "tags": [
+      "Retrieval & knowledge",
+      "Agent systems",
+      "Math & optimization",
+      "RL & simulation",
+      "Systems engineering"
+    ]
+  },
+  "cosmic-sociology-tutorial": {
+    "pushed_at": "2026-12-01T10:09:35Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials"
+    ]
+  },
+  "coursera2cloud": {
+    "pushed_at": "2026-11-12T13:45:46Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Media & visualization",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "covid-VAR": {
+    "pushed_at": "2026-08-18T08:17:41Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": true,
+      "limitation_mentions": true
+    },
+    "tags": [
+      "Education & tutorials",
+      "Systems engineering"
+    ]
+  },
+  "creator-audio-intelligence": {
+    "pushed_at": "2026-11-09T09:22:21Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": true,
+      "reproduction_mentions": true,
+      "limitation_mentions": true
+    },
+    "tags": [
+      "Media & visualization",
+      "Agent systems",
+      "Data & economics",
+      "Model systems",
+      "RL & simulation",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "cron-news": {
+    "pushed_at": "2026-12-08T12:15:11Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": true,
+      "benchmark_mentions": false,
+      "reproduction_mentions": true,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Media & visualization",
+      "Agent systems",
+      "Data & economics",
+      "Model systems",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "cryptocurrency-tutorial": {
+    "pushed_at": "2026-12-01T10:32:51Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials"
+    ]
+  },
+  "cryptography-tutorial": {
+    "pushed_at": "2026-12-01T10:32:49Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Model systems"
+    ]
+  },
+  "CSAPP": {
+    "pushed_at": "2026-10-30T10:24:48Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": []
+  },
+  "CSAPP-tutorial": {
+    "pushed_at": "2026-11-27T05:14:50Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": true,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Media & visualization",
+      "Model systems",
+      "Systems engineering"
+    ]
+  },
+  "cuda-tutorial": {
+    "pushed_at": "2026-12-01T10:34:44Z",
+    "status": "not_found",
+    "evidence": {}
+  },
+  "cuda_tutorial": {
+    "pushed_at": "2026-11-23T01:33:13Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Model systems"
+    ]
+  },
+  "CuriosityLongtermism": {
+    "pushed_at": "2026-11-06T15:22:39Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "RL & simulation"
+    ]
+  },
+  "Curse-of-Dim": {
+    "pushed_at": "2026-10-22T10:57:32Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": true,
+      "benchmark_mentions": true,
+      "reproduction_mentions": true,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Math & optimization",
+      "Media & visualization",
+      "Model systems",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "CV-tutorial": {
+    "pushed_at": "2026-11-27T05:18:31Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": true,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Agent systems",
+      "Math & optimization",
+      "Media & visualization",
+      "Model systems",
+      "Systems engineering"
+    ]
+  },
+  "dark-reader": {
+    "pushed_at": "2026-11-09T15:02:58Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": true,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "data-structures-tutorial": {
+    "pushed_at": "2026-12-01T07:42:59Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": false,
+      "benchmark_mentions": false,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Agent systems",
+      "Media & visualization",
+      "Systems engineering"
+    ]
+  },
+  "dataset-analysis-tutorial": {
+    "pushed_at": "2026-12-01T10:37:46Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": true,
+      "reproduction_mentions": true,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Education & tutorials",
+      "Agent systems",
+      "Math & optimization",
+      "Media & visualization",
+      "RL & simulation",
+      "Systems engineering"
+    ]
+  },
+  "datastructure_factory": {
+    "pushed_at": "2026-11-07T02:23:09Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": false,
+      "ci_mentions": false,
+      "benchmark_mentions": true,
+      "reproduction_mentions": false,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Model systems"
+    ]
+  },
+  "DDPG": {
+    "pushed_at": "2026-09-02T09:14:35Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": true,
+      "benchmark_mentions": true,
+      "reproduction_mentions": true,
+      "limitation_mentions": false
+    },
+    "tags": [
+      "Agent systems",
+      "Education & tutorials",
+      "Media & visualization",
+      "Model systems",
+      "RL & simulation",
+      "Retrieval & knowledge",
+      "Systems engineering"
+    ]
+  },
+  "ddz-rl-lab": {
+    "pushed_at": "2026-12-17T06:54:40Z",
+    "status": "ok",
+    "evidence": {
+      "readme_present": true,
+      "test_mentions": true,
+      "ci_mentions": true,
+      "benchmark_mentions": true,
+      "reproduction_mentions": true,
+      "limitation_mentions": true
+    },
+    "tags": [
+      "RL & simulation",
+      "Agent systems",
+      "Education & tutorials",
+      "Math & optimization",
       "Media & visualization",
       "Model systems",
       "Retrieval & knowledge",
