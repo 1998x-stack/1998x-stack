@@ -32,6 +32,9 @@ I explore how intelligent systems can be built, evaluated, and improved through 
 
 ## Repository intelligence
 
+[Repository Atlas dashboard](https://1998x-stack.github.io/1998x-stack/) (requires Pages deployment) · [Atlas operations](docs/atlas.md)
+
+
 [Public repository inventory](catalog/README.md) · [Project evidence review](catalog/evidence-review.md)
 
 The inventory separates broad exploration from selected engineering work. The evidence review records implementation boundaries and open verification tasks.
