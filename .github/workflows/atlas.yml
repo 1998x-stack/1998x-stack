@@ -25,11 +25,13 @@ jobs:
       - uses: actions/cache@v4
         if: github.event_name != 'pull_request'
         with:
-          path: catalog/readme-cache.json
-          key: atlas-readme-v1-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: atlas-readme-v1-
+          path: |
+            catalog/readme-cache.json
+            catalog/history.json
+          key: atlas-state-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: atlas-state-v2-
       - if: github.event_name != 'pull_request'
-        run: python scripts/refresh_catalog.py && python scripts/analyze.py && python -m scripts.enrich
+        run: python scripts/refresh_catalog.py && python scripts/analyze.py && python -m scripts.enrich && python -m scripts.evolution
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: python -m json.tool site/data.json > /dev/null
