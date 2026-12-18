@@ -1,0 +1,46 @@
+name: Repository Atlas
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 1 * * *'
+  push:
+    branches: [main]
+    paths: ['scripts/**', 'tests/**', 'site/**', '.github/workflows/atlas.yml']
+  pull_request:
+    paths: ['scripts/**', 'tests/**', 'site/**', '.github/workflows/atlas.yml']
+permissions:
+  contents: read
+concurrency:
+  group: atlas-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - if: github.event_name != 'pull_request'
+        run: python scripts/refresh_catalog.py && python scripts/analyze.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: python -m json.tool site/data.json > /dev/null
+      - uses: actions/upload-pages-artifact@v4
+        if: github.event_name != 'pull_request'
+        with:
+          path: site
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
